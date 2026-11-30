@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>TikTok Shop Growth System · Overcast Creators</title>
-<meta name="description" content="How we turn TikTok Shop creator videos into ads, landing pages and ROAS lift on Meta, Amazon and DTC.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,11 +73,13 @@ button{font:inherit}
 .wall{position:absolute;inset:-18% -8%;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;transform:rotate(-7deg) scale(1.06);z-index:0}
 .col{display:flex;flex-direction:column;gap:14px;animation:wall 60s linear infinite;will-change:transform}
 @keyframes wall{from{transform:translateY(0)}to{transform:translateY(-50%)}}
-.tile{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:linear-gradient(165deg,var(--a),var(--b));flex:0 0 auto}
-.tile .tid{position:absolute;left:10px;top:10px;font-family:var(--mono);font-size:10px;color:rgba(0,0,0,.55)}
-.tile .tmeta{position:absolute;left:10px;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:10px;color:rgba(0,0,0,.6)}
-.scrub{height:2px;background:rgba(0,0,0,.14);border-radius:2px;overflow:hidden;display:block}
-.scrub i{display:block;height:100%;background:rgba(0,0,0,.55)}
+.tile{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#1a1a1d;flex:0 0 auto}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 62%,rgba(0,0,0,.55) 100%)}
+.tile .tid{position:absolute;left:10px;top:10px;z-index:1;font-family:var(--sans);font-size:11px;font-weight:600;color:#fff;letter-spacing:.01em}
+.tile .tmeta{position:absolute;left:10px;right:10px;bottom:10px;z-index:1;display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:10px;color:rgba(255,255,255,.9)}
+.scrub{height:2px;background:rgba(255,255,255,.25);border-radius:2px;overflow:hidden;display:block}
+.scrub i{display:block;height:100%;background:#fff}
 .prod{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);background:rgba(255,255,255,.82);box-shadow:0 18px 30px rgba(0,0,0,.14)}
 .prod::before{content:"";position:absolute;background:#1A1A1A}
 .prod.bottle{width:26%;height:40%;border-radius:12px 12px 16px 16px}
@@ -356,10 +357,10 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 <header class="hero pad" id="top">
   <div class="wall" id="wall" aria-hidden="true"></div>
   <div class="hero-in in">
-    <div class="console" role="img" aria-label="Example brand: 1,240 videos pulled, 6 products mapped, 40 selected by AI, 80 pages built">
+    <div class="console" role="img" aria-label="Example brand: 3,012 videos pulled, 6 products mapped, 40 selected by AI, 80 pages built">
       <div class="console-top"><span class="live">Example brand · last 90 days</span><span>TikTok Shop → all channels</span></div>
       <div class="console-grid">
-        <div><b data-count="1240">1,240</b><small>Videos pulled</small></div>
+        <div><b data-count="3012">3,012</b><small>Videos pulled</small></div>
         <div><b data-count="6">6</b><small>Products mapped</small></div>
         <div><b data-count="40">40</b><small>Selected by AI</small></div>
         <div><b data-count="80">80</b><small>Pages built</small></div>
@@ -398,7 +399,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 </section>
 
 <!-- 5 · The flow -->
-<section class="flow" id="flow" aria-label="The flow: from 1,240 videos to the highest-ROAS page">
+<section class="flow" id="flow" aria-label="The flow: from 3,012 videos to the highest-ROAS page">
   <div class="stick fx">
     <div class="fx-rail">
       <span class="label">The flow · example brand</span>
@@ -410,14 +411,14 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
         <div><h3>AI spend management</h3><p>AI starts Meta and TikTok spend small and even across all 80 pages. Each round, it moves budget toward the pages returning the most.</p></div>
       </div>
       <ol class="fx-steps" id="fxSteps">
-        <li><button data-s="0" class="on"><span>01</span>Pull 1,240 videos<i><b></b></i></button></li>
+        <li><button data-s="0" class="on"><span>01</span>Pull 3,012 videos<i><b></b></i></button></li>
         <li><button data-s="1"><span>02</span>AI picks 40 winners<i><b></b></i></button></li>
         <li><button data-s="2"><span>03</span>Build 40 DTC + 40 Amazon pages<i><b></b></i></button></li>
         <li><button data-s="3"><span>04</span>AI spend management<i><b></b></i></button></li>
       </ol>
       <div class="swap fx-extra" id="fxExtra">
         <div class="on"><div class="lg" id="fxLegend"></div></div>
-        <div><div class="kv"><span>Scored</span><b>1,240 videos</b><span>Selected</span><b>Top 40</b><span>Score range</span><b>78–97</b></div></div>
+        <div><div class="kv"><span>Scored</span><b>3,012 videos</b><span>Selected</span><b>Top 40</b><span>Score range</span><b>78–97</b></div></div>
         <div><div class="kv"><span>DTC landing pages</span><b>40</b><span>Amazon pages</span><b>40</b><span>Source</span><b>One video each</b></div></div>
         <div>
           <div class="kv">
@@ -601,12 +602,13 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
   function inView(el){var r=el.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight;}
 
   /* ===== Shared example data (seeded, so every view tells the same story) ===== */
-  var PRODUCTS=[['Serum',318,'#F2B4C6','bottle'],['Moisturizer',241,'#CFE3CF','jar'],['Cleanser',196,'#BCD6F2','tube'],['SPF',187,'#F6D7A1','tube'],['Tint',172,'#E6BEA2','bottle'],['Mask',126,'#D5C6F0','jar']];
-  var N=1240, rng=mulberry32(20261125);
-  var prodOf=[]; PRODUCTS.forEach(function(p,i){for(var k=0;k<p[1];k++)prodOf.push(i);});
-  for(var i=N-1;i>0;i--){var j=Math.floor(rng()*(i+1));var t=prodOf[i];prodOf[i]=prodOf[j];prodOf[j]=t;}
+  var PRODUCTS=[['Serum',772,'#F2B4C6','bottle'],['Moisturizer',585,'#CFE3CF','jar'],['Cleanser',476,'#BCD6F2','tube'],['SPF',454,'#F6D7A1','tube'],['Tint',418,'#E6BEA2','bottle'],['Mask',307,'#D5C6F0','jar']];
+  var N=3012, rng=mulberry32(20261125);
+  // The picks and the spend simulation come from the original seeded draw, so they match the PowerPoint exactly.
+  var N0=1240, prod0=[]; [318,241,196,187,172,126].forEach(function(c,i){for(var k=0;k<c;k++)prod0.push(i);});
+  for(var i=N0-1;i>0;i--){var j=Math.floor(rng()*(i+1));var t=prod0[i];prod0[i]=prod0[j];prod0[j]=t;}
   var PICK_PROD=[0,4,3,1,2,5,0,3,4,1,1,0,3,1,4,4,3,2,1,3,0,0,1,1,5,0,4,0,5,1,4,2,1,0,0,4,5,1,0,5];
-  var ROWS=[]; PICK_PROD.forEach(function(pp){var k;do{k=Math.floor(rng()*N);}while(prodOf[k]!==pp||ROWS.indexOf(k)>-1);ROWS.push(k);});
+  var ROWS=[]; PICK_PROD.forEach(function(pp){var k;do{k=Math.floor(rng()*N0);}while(prod0[k]!==pp||ROWS.indexOf(k)>-1);ROWS.push(k);});
   var SCORES=[97,97,96,96,95,95,94,94,93,93,92,92,91,91,90,90,89,89,88,88,87,87,86,86,85,85,84,84,83,83,82,82,81,81,80,80,79,79,78,78];
   var vid=function(k){return 'V-'+String(k+1).padStart(4,'0');};
   var pickRow=new Int16Array(N).fill(-1); ROWS.forEach(function(k,i){pickRow[k]=i;});
@@ -616,6 +618,12 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
     PAGES.push({i:i,k:k,kind:'dtc',roas:DTC[i],noise:rng()*2-1,meta:.7,tt:.3});
     PAGES.push({i:i,k:k,kind:'amz',roas:AMZ[i],noise:rng()*2-1,meta:.3,tt:.7});
   });
+  // The full 3,012-video field: products spread at random, picked videos keep their product.
+  var prodOf=[], r2=mulberry32(3012); PRODUCTS.forEach(function(p,i){for(var k=0;k<p[1];k++)prodOf.push(i);});
+  for(var i=N-1;i>0;i--){var j=Math.floor(r2()*(i+1));var t=prodOf[i];prodOf[i]=prodOf[j];prodOf[j]=t;}
+  ROWS.forEach(function(k,i){if(prodOf[k]===PICK_PROD[i])return;for(var j=0;j<N;j++){if(pickRow[j]<0&&prodOf[j]===PICK_PROD[i]){prodOf[j]=prodOf[k];prodOf[k]=PICK_PROD[i];return;}}});
+  // Grid slot for each video, shuffled so the picks land all over the field.
+  var POS=[]; for(var i=0;i<N;i++)POS.push(i); var r3=mulberry32(77); for(var i=N-1;i>0;i--){var j=Math.floor(r3()*(i+1));var t=POS[i];POS[i]=POS[j];POS[j]=t;}
   var R=6, PER=10000, NP=PAGES.length;
   var SIM=[{spend:PAGES.map(function(){return 0;}),share:PAGES.map(function(){return 1/NP;}),est:PAGES.map(function(){return 0;}),blended:0}];
   for(var r=1;r<=R;r++){
@@ -637,15 +645,16 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 
   /* ===== Hero: video wall, console counters ===== */
   (function(){
-    var wr=mulberry32(7), wall=$('#wall');
+    var HERO=[["MAC", 4307351], ["Clinique", 12489685], ["Makeup by Mario", 1688939], ["Rare Beauty", 849360], ["Estée Lauder", 1146275], ["Too Faced", 5718909], ["Patrick Ta", 833821], ["Bobbi Brown", 841496], ["NYX", 2056925], ["MAC", 3321217], ["Clinique", 11919075], ["Makeup by Mario", 1447907], ["Rare Beauty", 3800919], ["Estée Lauder", 1485232], ["Too Faced", 1957298], ["Patrick Ta", 826851], ["Bobbi Brown", 255716], ["NYX", 674250], ["MAC", 1818904], ["Clinique", 6109869], ["Makeup by Mario", 2636149], ["Rare Beauty", 1870775], ["Estée Lauder", 836010], ["Too Faced", 1259980], ["Patrick Ta", 345555], ["Bobbi Brown", 375016], ["NYX", 940872], ["MAC", 3291497], ["Clinique", 2335205], ["Makeup by Mario", 809425], ["Rare Beauty", 776694], ["Estée Lauder", 2443840], ["Too Faced", 286779], ["Patrick Ta", 791091], ["MAC", 2022662], ["Clinique", 3937701], ["Makeup by Mario", 1201861], ["Rare Beauty", 479661], ["MAC", 2426903], ["Clinique", 2864668], ["Makeup by Mario", 417148], ["Rare Beauty", 374443]], wall=$('#wall');
+    var fmtV=function(v){return v>=1e6?(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':Math.round(v/1e3)+'K';};
     for(var c=0;c<6;c++){
       var col=document.createElement('div');col.className='col';
       col.style.animationDuration=(52+c*9)+'s';
       if(c%2)col.style.animationDirection='reverse';
       var html='';
       for(var t=0;t<7;t++){
-        var pi=Math.floor(wr()*6), pi2=(pi+1+Math.floor(wr()*5))%6, k=Math.floor(wr()*N);
-        html+='<div class="tile" style="--a:'+PRODUCTS[pi][2]+';--b:'+PRODUCTS[pi2][2]+'"><span class="tid">'+vid(k)+'</span><span class="prod '+PRODUCTS[pi][3]+'"></span><span class="tmeta"><span>▶ '+PRODUCTS[pi][0]+'</span><span class="scrub"><i style="width:'+(18+Math.floor(wr()*70))+'%"></i></span></span></div>';
+        var x=(c+t*6)%42, h=HERO[x];
+        html+='<div class="tile"><img src="media/h'+String(x+1).padStart(2,'0')+'.jpg" alt="" decoding="async"><span class="tid">'+h[0]+'</span><span class="tmeta"><span>&#9654; '+fmtV(h[1])+' views</span><span class="scrub"><i style="width:'+(18+((c*7+t)*37)%70)+'%"></i></span></span></div>';
       }
       col.innerHTML=html+html; wall.appendChild(col);
     }
@@ -764,7 +773,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
     var ax=16, ay=16, aw=G.W-32, ah=G.H-32;
     var cols=Math.max(12,Math.round(Math.sqrt(N*(aw/ah)*(14/9)))), rows=Math.ceil(N/cols);
     var cw=aw/cols, ch=ah/rows, tw=Math.min(cw*.8,ch*.8*9/14), th=tw*14/9;
-    G.pool=[]; for(var k=0;k<N;k++){G.pool.push({x:ax+(k%cols)*cw+(cw-tw)/2,y:ay+Math.floor(k/cols)*ch+(ch-th)/2,w:tw,h:th});}
+    G.pool=[]; for(var k=0;k<N;k++){var q=POS[k];G.pool.push({x:ax+(q%cols)*cw+(cw-tw)/2,y:ay+Math.floor(q/cols)*ch+(ch-th)/2,w:tw,h:th});}
     var gl=grid.offsetLeft, gt=grid.offsetTop;
     G.thumb=fvEls.map(function(fv){var h=fv.offsetHeight*.86, w=h*9/14;return {x:gl+fv.offsetLeft,y:gt+fv.offsetTop+(fv.offsetHeight-h)/2,w:w,h:h};});
     grid.style.setProperty('--thw',(G.thumb[0]?G.thumb[0].w:24).toFixed(1)+'px');
@@ -779,6 +788,12 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
   measure();
 
   function rr(x,y,w,h,rad){ctx.beginPath();if(ctx.roundRect)ctx.roundRect(x,y,w,h,rad);else ctx.rect(x,y,w,h);}
+  // 3,012 real video covers, one per tile, packed 64 across at 24x37px
+  var ATL=new Image(), atlOK=false; ATL.onload=function(){atlOK=true;}; ATL.src='media/field.jpg';
+  function tile(k,x,y,w,h){
+    if(atlOK)ctx.drawImage(ATL,(k%64)*24,Math.floor(k/64)*37,24,37,x,y,w,h);
+    else{ctx.fillStyle=PRODUCTS[prodOf[k]][2];ctx.fillRect(x,y,w,h);}
+  }
   function cubic(p0,p1,p2,p3,t){var u=1-t;return u*u*u*p0+3*u*u*t*p1+3*u*t*t*p2+t*t*t*p3;}
   function streamPts(c,j){var s=G.src[c],cd=G.card[j],gx=G.gap[PAGES[j].kind];return {x0:s.x,y0:s.y,x1:gx,y1:s.y+12,x2:gx,y2:cd.y+cd.h/2,x3:cd.x+6,y3:cd.y+cd.h/2};}
   var parts=[], acc=PAGES.map(function(){return {meta:0,tt:0};}), hit=PAGES.map(function(){return 0;});
@@ -855,11 +870,12 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       var scanY=lerp(0,G.H+30,ease(seg(l2,0,.58)));
       for(var k=0;k<N;k++){
         if(pickRow[k]>-1)continue;
-        var t=G.pool[k], ap=clamp((.06+l1*1.25-k/N)/.2);
+        var t=G.pool[k], ap=clamp((.06+l1*1.25-POS[k]/N)/.2);
         if(ap<=0)continue;
         var a=ap; if(l2>0&&t.y+t.h/2<scanY)a*=.14; a*=(1-fly);
         if(a<.01)continue;
-        ctx.globalAlpha=a; ctx.fillStyle=PRODUCTS[prodOf[k]][2]; rr(t.x,t.y,t.w,t.h,2); ctx.fill();
+        ctx.globalAlpha=a; tile(k,t.x,t.y,t.w,t.h);
+        ctx.fillStyle=PRODUCTS[prodOf[k]][2]; ctx.fillRect(t.x,t.y+t.h-Math.max(1.5,t.h*.1),t.w,Math.max(1.5,t.h*.1));
       }
       if(l2>0&&l2<.62){
         var gy=scanY; var g=ctx.createLinearGradient(0,gy-46,0,gy);
@@ -869,17 +885,17 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       }
       ROWS.forEach(function(k,i){
         var t=G.pool[k], th=G.thumb[i]; if(!th)return;
-        var ap=clamp((.06+l1*1.25-k/N)/.2); if(ap<=0&&fly<=0)return;
+        var ap=clamp((.06+l1*1.25-POS[k]/N)/.2); if(ap<=0&&fly<=0)return;
         var scanned=l2>0&&t.y+t.h/2<scanY;
         var x=lerp(t.x,th.x,fly), y=lerp(t.y,th.y,fly), w=lerp(t.w,th.w,fly), h=lerp(t.h,th.h,fly);
         ctx.globalAlpha=Math.max(ap,fly);
         if(scanned||fly>0){ctx.shadowColor='#E27BB9';ctx.shadowBlur=16;}
-        ctx.fillStyle=PRODUCTS[prodOf[k]][2]; rr(x,y,w,h,Math.max(2,w*.12)); ctx.fill();
-        ctx.shadowBlur=0;
+        tile(k,x,y,w,h);
+        ctx.shadowBlur=0; rr(x,y,w,h,Math.max(1,w*.08));
         if(scanned||fly>0){ctx.lineWidth=1.5;ctx.strokeStyle='#fff';ctx.stroke();}
       });
     } else {
-      ROWS.forEach(function(k,i){var th=G.thumb[i];if(!th)return;ctx.globalAlpha=1;ctx.fillStyle=PRODUCTS[prodOf[k]][2];rr(th.x,th.y,th.w,th.h,Math.max(2,th.w*.12));ctx.fill();
+      ROWS.forEach(function(k,i){var th=G.thumb[i];if(!th)return;ctx.globalAlpha=1;tile(k,th.x,th.y,th.w,th.h);
         ctx.fillStyle='rgba(0,0,0,.55)';ctx.beginPath();var cx=th.x+th.w/2,cy=th.y+th.h/2,s=Math.min(6,th.w*.22);ctx.moveTo(cx-s*.6,cy-s);ctx.lineTo(cx+s,cy);ctx.lineTo(cx-s*.6,cy+s);ctx.fill();});
       ctx.lineWidth=1;
       ROWS.forEach(function(k,i){
