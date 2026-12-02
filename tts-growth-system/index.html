@@ -90,15 +90,17 @@ button{font:inherit}
 .prod.jar::before{left:-4%;width:108%;top:-34%;height:36%;border-radius:8px 8px 2px 2px}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.2) 38%,rgba(0,0,0,.55) 68%,rgba(0,0,0,.92) 100%)}
 .hero-in{position:relative;z-index:2;display:flex;flex-direction:column;gap:clamp(28px,5vh,56px)}
-.console{align-self:center;width:min(460px,100%);background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:18px 20px;display:flex;flex-direction:column;gap:14px}
-.console-top{display:flex;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.75);text-transform:uppercase;letter-spacing:.04em}
+.stats{background:#000;color:#fff;padding-block:clamp(48px,9vh,104px)}
+.console{width:100%;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:clamp(16px,2.4vw,28px)}
+.console-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-family:var(--mono);font-size:12px;color:rgba(255,255,255,.75);text-transform:uppercase;letter-spacing:.04em}
 .live{display:inline-flex;align-items:center;gap:8px}
 .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--tt);box-shadow:0 0 0 0 rgba(111,233,210,.6);animation:ping 1.8s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 8px rgba(111,233,210,0)}100%{box-shadow:0 0 0 0 rgba(111,233,210,0)}}
-.console-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.console-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px clamp(18px,2.4vw,32px)}
+@media (max-width:720px){.console-grid{grid-template-columns:1fr 1fr}}
 .console-grid div{border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
-.console-grid b{display:block;font-size:34px;line-height:1;letter-spacing:-.03em;font-weight:500;font-variant-numeric:tabular-nums}
-.console-grid small{font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.7)}
+.console-grid b{display:block;font-size:clamp(34px,5vw,72px);line-height:1;letter-spacing:-.03em;font-weight:500;font-variant-numeric:tabular-nums}
+.console-grid small{display:block;margin-top:8px;font-family:var(--mono);font-size:12px;color:rgba(255,255,255,.7)}
 .console-bar{height:3px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}
 .console-bar i{display:block;height:100%;width:0;background:var(--grad)}
 .hero-h{display:grid;grid-template-columns:1.12fr 1fr;gap:0 24px;align-items:start;font-size:clamp(44px,5.7vw,96px)}
@@ -357,16 +359,6 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 <header class="hero pad" id="top">
   <div class="wall" id="wall" aria-hidden="true"></div>
   <div class="hero-in in">
-    <div class="console" role="img" aria-label="Example brand: 3,012 videos pulled, 6 products mapped, 40 selected by AI, 80 pages built">
-      <div class="console-top"><span class="live">Example brand · last 90 days</span><span>TikTok Shop → all channels</span></div>
-      <div class="console-grid">
-        <div><b data-count="3012">3,012</b><small>Videos pulled</small></div>
-        <div><b data-count="6">6</b><small>Products mapped</small></div>
-        <div><b data-count="40">40</b><small>Selected by AI</small></div>
-        <div><b data-count="80">80</b><small>Pages built</small></div>
-      </div>
-      <div class="console-bar"><i id="consoleBar"></i></div>
-    </div>
     <h1 class="d1 hero-h"><span>We uncover your top-performing content.</span><span>And help run it on every channel.</span></h1>
     <div class="hero-foot">
       <p class="lead">A growth system for TikTok Shop brands. We take the creator content that already converts and turn it into ads, landing pages and measurable lift on every other channel.</p>
@@ -395,6 +387,22 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       <div class="hz-count"><b id="hzNum">01</b> / 06</div>
     </div>
     <div class="hz-track" id="hzTrack"></div>
+  </div>
+</section>
+
+<!-- 4b · Example numbers -->
+<section class="stats pad" aria-label="Example brand results">
+  <div class="in">
+    <div class="console" role="img" aria-label="Example brand: 3,012 videos pulled, 6 products mapped, 40 selected by AI, 80 pages built">
+        <div class="console-top"><span class="live">Example brand · last 90 days</span><span>TikTok Shop → all channels</span></div>
+        <div class="console-grid">
+          <div><b data-count="3012">3,012</b><small>Videos pulled</small></div>
+          <div><b data-count="6">6</b><small>Products mapped</small></div>
+          <div><b data-count="40">40</b><small>Selected by AI</small></div>
+          <div><b data-count="80">80</b><small>Pages built</small></div>
+        </div>
+        <div class="console-bar"><i id="consoleBar"></i></div>
+      </div>
   </div>
 </section>
 
@@ -659,15 +667,19 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       col.innerHTML=html+html; wall.appendChild(col);
     }
     var nums=$$('.console-grid b'), bar=$('#consoleBar');
-    if(reduced){bar.style.width='100%';return;}
-    var t0=performance.now(), D=2600;
+    if(reduced||!('IntersectionObserver' in window)){bar.style.width='100%';return;}
     nums.forEach(function(b){b.textContent='0';});
-    (function tick(now){
-      var p=clamp((now-t0)/D), e=1-Math.pow(1-p,3);
-      nums.forEach(function(b){b.textContent=Math.round(e*+b.dataset.count).toLocaleString('en-US');});
-      bar.style.width=(e*100)+'%';
-      if(p<1)requestAnimationFrame(tick);
-    })(t0);
+    var run=function(){
+      var t0=performance.now(), D=2600;
+      (function tick(now){
+        var p=clamp((now-t0)/D), e=1-Math.pow(1-p,3);
+        nums.forEach(function(b){b.textContent=Math.round(e*+b.dataset.count).toLocaleString('en-US');});
+        bar.style.width=(e*100)+'%';
+        if(p<1)requestAnimationFrame(tick);
+      })(t0);
+    };
+    var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting){cio.disconnect();run();}},{threshold:.35});
+    cio.observe($('.console'));
   })();
 
   /* ===== Marquee ===== */
@@ -824,7 +836,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 
     // big number
     var bigTxt, unitTxt;
-    if(st===0){bigTxt=Math.round(clamp(l1*1.1)*N).toLocaleString('en-US');unitTxt='videos pulled';}
+    if(st===0){bigTxt=Math.round(clamp(l1*1.25-.04)*N).toLocaleString('en-US');unitTxt='videos pulled';}
     else if(st===1){bigTxt=Math.round(lerp(N,40,ease(seg(l2,0,.62)))).toLocaleString('en-US');unitTxt=l2<.62?'videos in contention':'videos selected';}
     else if(st===2){bigTxt=String(Math.round(l3*80));unitTxt='pages built';}
     else {var best=rd?Math.max.apply(null,SIM[rd].est):0;bigTxt=rd?best.toFixed(1)+'x':'—';unitTxt=rd?'best page ROAS · round '+rd:'spend about to start';}
