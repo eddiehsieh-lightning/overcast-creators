@@ -95,16 +95,17 @@ button{font:inherit}
 .live{display:inline-flex;align-items:center;gap:8px}
 .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--tt);box-shadow:0 0 0 0 rgba(111,233,210,.6);animation:ping 1.8s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 8px rgba(111,233,210,0)}100%{box-shadow:0 0 0 0 rgba(111,233,210,0)}}
-.hero-h{display:grid;grid-template-columns:1.12fr 1fr;gap:0 24px;align-items:start;font-size:clamp(44px,5.7vw,96px)}
-.hero-h span:last-child{text-align:right;padding-top:.95em}
+.hero-h{display:flex;flex-direction:column;align-items:flex-start;gap:0;font-size:clamp(40px,min(6.2vw,10.5vh),88px);text-wrap:wrap}
+.hero-h>span{display:block;max-width:100%}
+.hero-h>span:last-child{margin-top:.24em;padding-bottom:.08em;background:linear-gradient(100deg,#E27BB9 0%,#F2A8D3 45%,#fff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-h .nw{white-space:nowrap}
 .hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.22);padding-top:20px}
 .hero-foot .lead{color:rgba(255,255,255,.82);max-width:44ch}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 @media (max-width:760px){
   .wall{grid-template-columns:repeat(3,1fr)}
   .col:nth-child(n+4){display:none}
-  .hero-h{grid-template-columns:1fr}
-  .hero-h span:last-child{padding-top:.15em}
+  .hero-h{font-size:clamp(36px,11vw,60px)}
 }
 
 /* ---------- marquee ---------- */
@@ -351,7 +352,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 <header class="hero pad" id="top">
   <div class="wall" id="wall" aria-hidden="true"></div>
   <div class="hero-in in">
-    <h1 class="d1 hero-h"><span>We uncover your top-performing content.</span><span>And help run it on every channel.</span></h1>
+    <h1 class="d1 hero-h"><span>We uncover your<br> <span class="nw">top-performing</span> content.</span><span>And help run it on every channel.</span></h1>
     <div class="hero-foot">
       <p class="lead">A growth platform for TikTok Shop brands. We take the creator content that already converts and turn it into ads, landing pages and measurable lift on every other channel.</p>
       <div class="cta"><a class="pill w" href="#flow">See the flow ↓</a><a class="pill ghost" href="#system">How it works</a></div>
