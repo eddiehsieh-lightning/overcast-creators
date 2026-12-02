@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>TikTok Shop Growth System · Overcast Creators</title>
+<title>Lightning Growth Platform by Overcast · Overcast Creators</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,7 +62,9 @@ button{font:inherit}
 .topbar{position:fixed;left:0;top:0;width:100%;height:2px;background:var(--mag);transform-origin:0 0;transform:scaleX(0);z-index:60}
 .nav{position:fixed;left:0;right:0;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:calc(env(safe-area-inset-top,0px) + 16px) var(--gr) 16px var(--gl);mix-blend-mode:difference;color:#fff;pointer-events:none}
 .nav>*{pointer-events:auto}
-.brand{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.brand{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.brand span{font-weight:400;opacity:.7}
+@media (max-width:560px){.brand{font-size:12px;letter-spacing:.1em}.brand span{display:none}}
 .nav-links{display:flex;gap:28px;font-size:14px}
 .nav-links a{text-decoration:none;opacity:.9}
 .nav .pill{height:38px;font-size:14px;padding:0 18px;background:#fff;color:#000}
@@ -90,19 +92,9 @@ button{font:inherit}
 .prod.jar::before{left:-4%;width:108%;top:-34%;height:36%;border-radius:8px 8px 2px 2px}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.2) 38%,rgba(0,0,0,.55) 68%,rgba(0,0,0,.92) 100%)}
 .hero-in{position:relative;z-index:2;display:flex;flex-direction:column;gap:clamp(28px,5vh,56px)}
-.stats{background:#000;color:#fff;padding-block:clamp(48px,9vh,104px)}
-.console{width:100%;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:clamp(16px,2.4vw,28px)}
-.console-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-family:var(--mono);font-size:12px;color:rgba(255,255,255,.75);text-transform:uppercase;letter-spacing:.04em}
 .live{display:inline-flex;align-items:center;gap:8px}
 .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--tt);box-shadow:0 0 0 0 rgba(111,233,210,.6);animation:ping 1.8s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 8px rgba(111,233,210,0)}100%{box-shadow:0 0 0 0 rgba(111,233,210,0)}}
-.console-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px clamp(18px,2.4vw,32px)}
-@media (max-width:720px){.console-grid{grid-template-columns:1fr 1fr}}
-.console-grid div{border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
-.console-grid b{display:block;font-size:clamp(34px,5vw,72px);line-height:1;letter-spacing:-.03em;font-weight:500;font-variant-numeric:tabular-nums}
-.console-grid small{display:block;margin-top:8px;font-family:var(--mono);font-size:12px;color:rgba(255,255,255,.7)}
-.console-bar{height:3px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}
-.console-bar i{display:block;height:100%;width:0;background:var(--grad)}
 .hero-h{display:grid;grid-template-columns:1.12fr 1fr;gap:0 24px;align-items:start;font-size:clamp(44px,5.7vw,96px)}
 .hero-h span:last-child{text-align:right;padding-top:.95em}
 .hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.22);padding-top:20px}
@@ -348,7 +340,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 <body>
 <div class="topbar" id="topbar"></div>
 <nav class="nav" aria-label="Deck">
-  <a class="brand" href="#top">Growth System</a>
+  <a class="brand" href="#top">Lightning Growth Platform <span>by Overcast</span></a>
   <div class="nav-links">
     <a href="#system">System</a><a href="#flow">Flow</a><a href="#pages">Pages</a><a href="#measure">Measure</a>
   </div>
@@ -361,7 +353,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
   <div class="hero-in in">
     <h1 class="d1 hero-h"><span>We uncover your top-performing content.</span><span>And help run it on every channel.</span></h1>
     <div class="hero-foot">
-      <p class="lead">A growth system for TikTok Shop brands. We take the creator content that already converts and turn it into ads, landing pages and measurable lift on every other channel.</p>
+      <p class="lead">A growth platform for TikTok Shop brands. We take the creator content that already converts and turn it into ads, landing pages and measurable lift on every other channel.</p>
       <div class="cta"><a class="pill w" href="#flow">See the flow ↓</a><a class="pill ghost" href="#system">How it works</a></div>
     </div>
   </div>
@@ -387,22 +379,6 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       <div class="hz-count"><b id="hzNum">01</b> / 06</div>
     </div>
     <div class="hz-track" id="hzTrack"></div>
-  </div>
-</section>
-
-<!-- 4b · Example numbers -->
-<section class="stats pad" aria-label="Example brand results">
-  <div class="in">
-    <div class="console" role="img" aria-label="Example brand: 3,012 videos pulled, 6 products mapped, 40 selected by AI, 80 pages built">
-        <div class="console-top"><span class="live">Example brand · last 90 days</span><span>TikTok Shop → all channels</span></div>
-        <div class="console-grid">
-          <div><b data-count="3012">3,012</b><small>Videos pulled</small></div>
-          <div><b data-count="6">6</b><small>Products mapped</small></div>
-          <div><b data-count="40">40</b><small>Selected by AI</small></div>
-          <div><b data-count="80">80</b><small>Pages built</small></div>
-        </div>
-        <div class="console-bar"><i id="consoleBar"></i></div>
-      </div>
   </div>
 </section>
 
@@ -590,7 +566,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       <div><span class="mono">02</span><h3>Pick winners, request rights</h3><p>AI picks the best videos from the last 90 days. We request usage rights from the creators.</p></div>
       <div><span class="mono">03</span><h3>Run ads, measure lift</h3><p>Pages and ads go live on Meta and TikTok. ROAS lift is reported against your baseline.</p></div>
     </div>
-    <div class="foot"><span>TikTok Shop Growth System · pitch draft</span><span>Figures marked as examples are illustrative until replaced with a brand's own data.</span></div>
+    <div class="foot"><span>Lightning Growth Platform by Overcast · pitch draft</span><span>Figures marked as examples are illustrative until replaced with a brand's own data.</span></div>
   </div>
 </section>
 
@@ -651,7 +627,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
   RANK.slice(0,8).forEach(function(j){STATUS[j]='scale';}); RANK.slice(-24).forEach(function(j){STATUS[j]='pause';});
   var pname=function(k){return PRODUCTS[prodOf[k]][0];};
 
-  /* ===== Hero: video wall, console counters ===== */
+  /* ===== Hero: video wall ===== */
   (function(){
     var HERO=[["MAC", 4307351], ["Clinique", 12489685], ["Makeup by Mario", 1688939], ["Rare Beauty", 849360], ["Estée Lauder", 1146275], ["Too Faced", 5718909], ["Patrick Ta", 833821], ["Bobbi Brown", 841496], ["NYX", 2056925], ["MAC", 3321217], ["Clinique", 11919075], ["Makeup by Mario", 1447907], ["Rare Beauty", 3800919], ["Estée Lauder", 1485232], ["Too Faced", 1957298], ["Patrick Ta", 826851], ["Bobbi Brown", 255716], ["NYX", 674250], ["MAC", 1818904], ["Clinique", 6109869], ["Makeup by Mario", 2636149], ["Rare Beauty", 1870775], ["Estée Lauder", 836010], ["Too Faced", 1259980], ["Patrick Ta", 345555], ["Bobbi Brown", 375016], ["NYX", 940872], ["MAC", 3291497], ["Clinique", 2335205], ["Makeup by Mario", 809425], ["Rare Beauty", 776694], ["Estée Lauder", 2443840], ["Too Faced", 286779], ["Patrick Ta", 791091], ["MAC", 2022662], ["Clinique", 3937701], ["Makeup by Mario", 1201861], ["Rare Beauty", 479661], ["MAC", 2426903], ["Clinique", 2864668], ["Makeup by Mario", 417148], ["Rare Beauty", 374443]], wall=$('#wall');
     var fmtV=function(v){return v>=1e6?(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':Math.round(v/1e3)+'K';};
@@ -666,20 +642,6 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       }
       col.innerHTML=html+html; wall.appendChild(col);
     }
-    var nums=$$('.console-grid b'), bar=$('#consoleBar');
-    if(reduced||!('IntersectionObserver' in window)){bar.style.width='100%';return;}
-    nums.forEach(function(b){b.textContent='0';});
-    var run=function(){
-      var t0=performance.now(), D=2600;
-      (function tick(now){
-        var p=clamp((now-t0)/D), e=1-Math.pow(1-p,3);
-        nums.forEach(function(b){b.textContent=Math.round(e*+b.dataset.count).toLocaleString('en-US');});
-        bar.style.width=(e*100)+'%';
-        if(p<1)requestAnimationFrame(tick);
-      })(t0);
-    };
-    var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting){cio.disconnect();run();}},{threshold:.35});
-    cio.observe($('.console'));
   })();
 
   /* ===== Marquee ===== */
