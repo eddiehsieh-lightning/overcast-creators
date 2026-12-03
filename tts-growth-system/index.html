@@ -367,7 +367,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 <section class="read" id="why" aria-label="The opportunity">
   <div class="stick pad"><div class="in">
     <span class="label">The opportunity</span>
-    <p class="read-p" id="readP">TikTok Shop brands publish thousands of creator videos every quarter. The best of them sell on TikTok, then stop. We take the content that already converts and put it to work on Meta, on Amazon and on your own site.</p>
+    <p class="read-p" id="readP">TikTok Shop brands publish thousands of creator videos every quarter. The best of them sell on TikTok, then stop. We take the content that already converts and run it as TikTok Ads that send shoppers to Amazon and to your own site.</p>
     <div class="read-foot">Keep scrolling</div>
   </div></div>
 </section>
@@ -393,7 +393,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
         <div class="on"><h3>Pull your videos</h3><p>Every video from the last 90 days, matched to the product ID it sells.</p></div>
         <div><h3>AI winning creative</h3><p>AI scores every video on TikTok sales and on how likely it is to sell elsewhere. The top 40 go forward.</p></div>
         <div><h3>Build pages</h3><p>Each of the 40 videos gets a DTC landing page and an Amazon page.</p></div>
-        <div><h3>AI spend management</h3><p>AI starts Meta and TikTok spend small and even across all 80 pages. Each round, it moves budget toward the pages returning the most.</p></div>
+        <div><h3>AI spend management</h3><p>AI starts TikTok Ads spend small and even across all 80 pages. Each round, it moves budget toward the pages returning the most.</p></div>
       </div>
       <ol class="fx-steps" id="fxSteps">
         <li><button data-s="0" class="on"><span>01</span>Pull 3,012 videos<i><b></b></i></button></li>
@@ -409,12 +409,12 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
           <div class="kv">
             <span>Round</span><b id="fxRound">0 of 6</b>
             <span>Spend so far</span><b id="fxSpend">$0</b>
-            <span>Meta · TikTok</span><b id="fxSplit">$0 · $0</b>
+            <span>To DTC · to Amazon</span><b id="fxSplit">$0 · $0</b>
             <span>Blended ROAS</span><b id="fxBlend">—</b>
           </div>
           <div class="tgl">
-            <button aria-pressed="true" data-ch="meta"><i style="background:var(--meta)"></i>Meta</button>
-            <button aria-pressed="true" data-ch="tt"><i style="background:var(--tt)"></i>TikTok</button>
+            <button aria-pressed="true" data-ch="meta"><i style="background:var(--dtc)"></i>To DTC</button>
+            <button aria-pressed="true" data-ch="tt"><i style="background:var(--amz)"></i>To Amazon</button>
           </div>
           <div class="insp" id="fxInsp" aria-live="polite">Select any page to see its spend and ROAS.</div>
         </div>
@@ -424,8 +424,8 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       <canvas id="fxCanvas" aria-hidden="true"></canvas>
       <div class="fx-head" id="fxHead">
         <div><span>Selected videos</span></div>
-        <div><span class="hl">DTC pages</span><span class="src meta" id="srcMeta">Meta ads</span></div>
-        <div><span class="hl">Amazon pages</span><span class="src tt" id="srcTT">TikTok ads</span></div>
+        <div><span class="hl">DTC pages</span><span class="src tt" id="srcMeta">TikTok Ads</span></div>
+        <div><span class="hl">Amazon pages</span><span class="src tt" id="srcTT">TikTok Ads</span></div>
       </div>
       <div class="fx-grid" id="fxGrid"></div>
       <div class="fx-note">Illustrative simulation</div>
@@ -496,7 +496,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
           </div>
           <div class="s-url lpurl"></div>
         </div></div>
-        <span class="mono">DTC landing page · Meta traffic</span>
+        <span class="mono">DTC landing page · TikTok Ads traffic</span>
       </div>
       <div class="ph-wrap">
         <div class="phone"><div class="screen">
@@ -511,7 +511,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
           </div>
           <div class="s-url lpurl2"></div>
         </div></div>
-        <span class="mono">Amazon page · TikTok traffic</span>
+        <span class="mono">Amazon page · TikTok Ads traffic</span>
       </div>
     </div>
   </div>
@@ -521,11 +521,11 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 <section class="sec pad" id="routes">
   <div class="in">
     <div class="sec-head">
-      <div><span class="label">Step 5 · Run ads</span><h2 class="d2">Meta to DTC. TikTok to Amazon. And so on.</h2></div>
+      <div><span class="label">Step 5 · Run ads</span><h2 class="d2">One ad channel. Two places to buy.</h2></div>
       <p class="lead muted">Every selected video runs where the data says it sells. Line widths show where spend settled in the flow above. Hover or tap a route.</p>
     </div>
-    <div class="sk-wrap"><svg class="sankey" id="sankey" viewBox="0 0 1000 420" role="img" aria-label="Spend routes from selected videos through Meta and TikTok ads to DTC and Amazon pages"></svg></div>
-    <p class="sk-cap" id="skCap">Meta ads mostly drive to DTC landing pages. TikTok ads mostly drive to Amazon pages.</p>
+    <div class="sk-wrap"><svg class="sankey" id="sankey" viewBox="0 0 1000 420" role="img" aria-label="Spend routes from selected videos through TikTok Ads to DTC and Amazon pages"></svg></div>
+    <p class="sk-cap" id="skCap">All spend runs through TikTok Ads. AI splits it between DTC landing pages and Amazon pages by which returns more.</p>
   </div>
 </section>
 
@@ -565,7 +565,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
     <div class="steps3">
       <div><span class="mono">01</span><h3>Connect your shop</h3><p>TikTok Shop, product catalog and ad accounts.</p></div>
       <div><span class="mono">02</span><h3>Pick winners, request rights</h3><p>AI picks the best videos from the last 90 days. We request usage rights from the creators.</p></div>
-      <div><span class="mono">03</span><h3>Run ads, measure lift</h3><p>Pages and ads go live on Meta and TikTok. ROAS lift is reported against your baseline.</p></div>
+      <div><span class="mono">03</span><h3>Run ads, measure lift</h3><p>Pages go live and TikTok Ads send traffic to them. ROAS lift is reported against your baseline.</p></div>
     </div>
     <div class="foot"><span>Lightning Growth Platform by Overcast · pitch draft</span><span>Figures marked as examples are illustrative until replaced with a brand's own data.</span></div>
   </div>
@@ -600,8 +600,8 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
   var DTC=[4.8,2.1,3.6,1.2,2.7,0.9,3.1,1.7,2.4,1.4,3.7,1.9,1.4,4.1,1.2,2.9,2.9,2.2,1.8,0.8,1.5,2.8,4.2,1.5,2.9,1.7,2.1,1.6,1.6,3.8,3.2,0.9,4.1,2.6,2.1,0.8,2.0,2.1,3.6,2.8],
       AMZ=[3.2,3.9,1.6,2.2,1.1,2.9,1.9,4.3,1.3,2.6,0.9,2.4,1.1,0.7,1.7,2.0,1.5,1.2,3.7,3.3,2.5,3.4,2.7,3.0,2.5,3.7,2.2,1.8,1.2,3.5,2.6,0.7,1.7,0.9,1.5,0.7,1.2,3.6,2.3,2.9];
   var PAGES=[]; ROWS.forEach(function(k,i){
-    PAGES.push({i:i,k:k,kind:'dtc',roas:DTC[i],noise:rng()*2-1,meta:.7,tt:.3});
-    PAGES.push({i:i,k:k,kind:'amz',roas:AMZ[i],noise:rng()*2-1,meta:.3,tt:.7});
+    PAGES.push({i:i,k:k,kind:'dtc',roas:DTC[i],noise:rng()*2-1,meta:1,tt:0});
+    PAGES.push({i:i,k:k,kind:'amz',roas:AMZ[i],noise:rng()*2-1,meta:0,tt:1});
   });
   // The full 3,012-video field: products spread at random, picked videos keep their product.
   var prodOf=[], r2=mulberry32(3012); PRODUCTS.forEach(function(p,i){for(var k=0;k<p[1];k++)prodOf.push(i);});
@@ -647,7 +647,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
 
   /* ===== Marquee ===== */
   (function(){
-    var words=['TikTok Shop','1,000s of videos','AI selection','Usage rights','DTC landing pages','Amazon pages','Meta ads','TikTok ads','ROAS lift'];
+    var words=['TikTok Shop','1,000s of videos','AI selection','Usage rights','DTC landing pages','Amazon pages','TikTok Ads','ROAS lift'];
     var one=words.map(function(w){return '<span>'+w+'</span><em>→</em>';}).join('');
     $('#mq').innerHTML=one+one;
   })();
@@ -680,10 +680,9 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       detect:(function(){var v=[92,88,61,54,47,40],s='<svg viewBox="0 0 360 150" role="img" aria-label="AI scores, two videos flagged">';v.forEach(function(x,i){var y=16+i*21;s+='<rect x="16" y="'+y+'" width="300" height="12" rx="6" fill="#fff"/><rect x="16" y="'+y+'" width="'+(x*3)+'" height="12" rx="6" fill="'+(i<2?'#B42C7E':'#000')+'" fill-opacity="'+(i<2?1:.25)+'"/><text x="330" y="'+(y+10.5)+'" font-size="11" fill="#000" '+M+'>'+x+'</text>';});return s+'</svg>';})(),
       license:'<svg viewBox="0 0 360 150" role="img" aria-label="Usage rights, flat fee and percentage of spend"><rect x="16" y="14" width="150" height="122" rx="12" fill="#fff"/><rect x="32" y="32" width="90" height="8" rx="4" fill="#000"/><rect x="32" y="52" width="118" height="6" rx="3" fill="#000" fill-opacity=".15"/><rect x="32" y="66" width="104" height="6" rx="3" fill="#000" fill-opacity=".15"/><rect x="32" y="80" width="112" height="6" rx="3" fill="#000" fill-opacity=".15"/><path d="M34 112 q 14 -18 26 0 t 26 0" fill="none" stroke="#000" stroke-width="2"/>'+
         ['Usage rights ✓','Flat fee','% of ad spend'].map(function(l,i){return '<rect x="184" y="'+(22+i*38)+'" width="160" height="28" rx="14" fill="'+(i===2?'#B42C7E':'#000')+'"/><text x="264" y="'+(40.5+i*38)+'" text-anchor="middle" font-size="13" fill="#fff" '+S+'>'+l+'</text>';}).join('')+'</svg>',
-      launch:'<svg viewBox="0 0 360 150" role="img" aria-label="Meta ads to a DTC page, TikTok ads to an Amazon page">'+
-        '<rect x="16" y="24" width="84" height="28" rx="14" fill="#7B93FF"/><text x="58" y="42.5" text-anchor="middle" font-size="13" fill="#000" '+S+'>Meta</text>'+
-        '<rect x="16" y="96" width="84" height="28" rx="14" fill="#6FE9D2"/><text x="58" y="114.5" text-anchor="middle" font-size="13" fill="#000" '+S+'>TikTok</text>'+
-        '<path d="M100 38 H 176" stroke="#000" stroke-dasharray="4 4"/><path d="M100 110 H 176" stroke="#000" stroke-dasharray="4 4"/>'+
+      launch:'<svg viewBox="0 0 360 150" role="img" aria-label="TikTok Ads to a DTC page and to an Amazon page">'+
+        '<rect x="12" y="60" width="96" height="30" rx="15" fill="#6FE9D2"/><text x="60" y="79.5" text-anchor="middle" font-size="13" fill="#000" '+S+'>TikTok Ads</text>'+
+        '<path d="M108 75 C 144 75 144 40 176 40" fill="none" stroke="#000" stroke-dasharray="4 4"/><path d="M108 75 C 144 75 144 110 176 110" fill="none" stroke="#000" stroke-dasharray="4 4"/>'+
         '<rect x="180" y="12" width="76" height="56" rx="8" fill="#fff"/><rect x="180" y="12" width="76" height="20" rx="8" fill="#E27BB9"/><text x="218" y="56" text-anchor="middle" font-size="11" fill="#000" '+M+'>DTC</text>'+
         '<rect x="180" y="82" width="76" height="56" rx="8" fill="#fff"/><rect x="180" y="82" width="76" height="20" rx="8" fill="#F0BE5A"/><text x="218" y="126" text-anchor="middle" font-size="11" fill="#000" '+M+'>Amazon</text>'+
         '<rect x="272" y="12" width="72" height="56" rx="8" fill="#fff" fill-opacity=".6"/><rect x="272" y="82" width="72" height="56" rx="8" fill="#fff" fill-opacity=".6"/><text x="308" y="44" text-anchor="middle" font-size="16" fill="#000" fill-opacity=".4" '+S+'>+39</text><text x="308" y="114" text-anchor="middle" font-size="16" fill="#000" fill-opacity=".4" '+S+'>+39</text></svg>',
@@ -695,7 +694,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       ['Pull your videos','Pull every video from the last 90 days and match each one to its product ID.','pull'],
       ['AI winning creative','AI finds your best-selling videos, plus the ones most likely to sell on other channels.','detect'],
       ['Request usage rights','Ask each creator for usage rights. Pay a flat fee plus a percentage of ad spend.','license'],
-      ['Build pages, run ads','Build a landing page for each product or video. Run Meta ads to your site and TikTok ads to Amazon.','launch'],
+      ['Build pages, run ads','Build a landing page for each product or video. Run TikTok Ads to your site and to Amazon.','launch'],
       ['Measure ROAS lift','Compare ROAS on every page and ad against your current baseline. Scale what works.','measure']
     ];
     var h=M6.map(function(m,i){return '<article class="mv"><div class="n"><span>0'+(i+1)+'</span><span>'+m[0]+'</span></div><h3>'+m[0]+'</h3><p>'+m[1]+'</p>'+viz[m[2]]+'</article>';}).join('');
@@ -772,7 +771,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
   function cubic(p0,p1,p2,p3,t){var u=1-t;return u*u*u*p0+3*u*u*t*p1+3*u*t*t*p2+t*t*t*p3;}
   function streamPts(c,j){var s=G.src[c],cd=G.card[j],gx=G.gap[PAGES[j].kind];return {x0:s.x,y0:s.y,x1:gx,y1:s.y+12,x2:gx,y2:cd.y+cd.h/2,x3:cd.x+6,y3:cd.y+cd.h/2};}
   var parts=[], acc=PAGES.map(function(){return {meta:0,tt:0};}), hit=PAGES.map(function(){return 0;});
-  var COLORS={meta:'#7B93FF',tt:'#6FE9D2'};
+  var COLORS={meta:'#E27BB9',tt:'#F0BE5A'};
   var lastStage=-1, lastBig='', lastInsp='';
   function setT(el,v){if(el._v!==v){el.textContent=v;el._v=v;}}
   function setS(o,k,v){if(o.last[k]!==v){o.el.style[k]=v;o.last[k]=v;}}
@@ -829,7 +828,7 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
       setT($('#fxBlend'),tot?SIM[1].blended.toFixed(2)+'x → '+bl.toFixed(2)+'x':'—');
       if(selJ>-1){
         var pg=PAGES[selJ], s=spendNow[selJ];
-        var txt='<b>'+(pg.kind==='dtc'?'DTC landing page':'Amazon page')+' · '+pname(pg.k)+' '+vid(pg.k)+'</b><br>Spend '+fmt$(s)+' (Meta '+fmt$(s*pg.meta)+', TikTok '+fmt$(s*pg.tt)+')<br>ROAS '+(rd?SIM[rd].est[selJ].toFixed(2)+'x':'not measured yet')+(done&&STATUS[selJ]?' · '+(STATUS[selJ]==='scale'?'scale it':'pause it'):'');
+        var txt='<b>'+(pg.kind==='dtc'?'DTC landing page':'Amazon page')+' · '+pname(pg.k)+' '+vid(pg.k)+'</b><br>TikTok Ads spend '+fmt$(s)+'<br>ROAS '+(rd?SIM[rd].est[selJ].toFixed(2)+'x':'not measured yet')+(done&&STATUS[selJ]?' · '+(STATUS[selJ]==='scale'?'scale it':'pause it'):'');
         if(txt!==lastInsp){insp.innerHTML=txt;lastInsp=txt;}
       }
     }
@@ -922,9 +921,9 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
   /* ===== Detect: scorecards ===== */
   (function(){
     var V=[
-      {k:ROWS[0],tag:'Top performer',cls:'hot',head:'Proven on TikTok Shop and ready for paid.',tt:[['GMV per 1,000 views',92],['Conversion rate',88],['Watch-through',81]],pot:[['Hook in the first 2 seconds',90],['Product shown clearly',86],['Claims safe for paid ads',78],['Crops cleanly to 4:5 and 1:1',84]],routes:[['Meta → DTC',88],['TikTok → Amazon',61]],verdict:'Selected. Leads the Meta → DTC route.'},
-      {k:ROWS[5],tag:'High potential',cls:'sleep',head:'Barely pushed on TikTok, built for paid.',tt:[['GMV per 1,000 views',64],['Conversion rate',71],['Watch-through',77]],pot:[['Hook in the first 2 seconds',93],['Product shown clearly',90],['Claims safe for paid ads',88],['Crops cleanly to 4:5 and 1:1',91]],routes:[['Meta → DTC',84],['TikTok → Amazon',72]],verdict:'Selected. Few TikTok views so far, but it scores high on everything paid media needs.'},
-      {k:ROWS[7],tag:'Top performer',cls:'hot',head:'A search-style demo that suits Amazon.',tt:[['GMV per 1,000 views',85],['Conversion rate',83],['Watch-through',74]],pot:[['Hook in the first 2 seconds',76],['Product shown clearly',92],['Claims safe for paid ads',95],['Crops cleanly to 4:5 and 1:1',70]],routes:[['Meta → DTC',58],['TikTok → Amazon',89]],verdict:'Selected. Leads the TikTok → Amazon route.'}
+      {k:ROWS[0],tag:'Top performer',cls:'hot',head:'Proven on TikTok Shop and ready for paid.',tt:[['GMV per 1,000 views',92],['Conversion rate',88],['Watch-through',81]],pot:[['Hook in the first 2 seconds',90],['Product shown clearly',86],['Claims safe for paid ads',78],['Crops cleanly to 4:5 and 1:1',84]],routes:[['TikTok Ads → DTC',88],['TikTok Ads → Amazon',61]],verdict:'Selected. Leads the DTC route.'},
+      {k:ROWS[5],tag:'High potential',cls:'sleep',head:'Barely pushed on TikTok, built for paid.',tt:[['GMV per 1,000 views',64],['Conversion rate',71],['Watch-through',77]],pot:[['Hook in the first 2 seconds',93],['Product shown clearly',90],['Claims safe for paid ads',88],['Crops cleanly to 4:5 and 1:1',91]],routes:[['TikTok Ads → DTC',84],['TikTok Ads → Amazon',72]],verdict:'Selected. Few TikTok views so far, but it scores high on everything paid media needs.'},
+      {k:ROWS[7],tag:'Top performer',cls:'hot',head:'A search-style demo that suits Amazon.',tt:[['GMV per 1,000 views',85],['Conversion rate',83],['Watch-through',74]],pot:[['Hook in the first 2 seconds',76],['Product shown clearly',92],['Claims safe for paid ads',95],['Crops cleanly to 4:5 and 1:1',70]],routes:[['TikTok Ads → DTC',58],['TikTok Ads → Amazon',89]],verdict:'Selected. Leads the Amazon route.'}
     ];
     var list=$('#vlist'), card=$('#scoreCard');
     V.forEach(function(v,i){
@@ -990,22 +989,17 @@ input[type=range]{width:100%;accent-color:var(--mag-2)}
   (function(){
     var sp=SIM[R].spend, v={md:0,ma:0,td:0,ta:0};
     PAGES.forEach(function(pg,j){if(pg.kind==='dtc'){v.md+=sp[j]*pg.meta;v.td+=sp[j]*pg.tt;}else{v.ma+=sp[j]*pg.meta;v.ta+=sp[j]*pg.tt;}});
-    var total=v.md+v.ma+v.td+v.ta, H=300, top=60, scale=H/total, gap=26;
-    var meta=v.md+v.ma, tt=v.td+v.ta, dtc=v.md+v.td, amz=v.ma+v.ta;
-    var nodes={src:{x:40,y:top,h:H+gap},meta:{x:470,y:top,h:meta*scale},tt:{x:470,y:top+meta*scale+gap,h:tt*scale},dtc:{x:900,y:top,h:dtc*scale},amz:{x:900,y:top+dtc*scale+gap,h:amz*scale}};
+    var dtc=v.md+v.td, amz=v.ma+v.ta, total=dtc+amz, H=300, top=60, scale=H/total, gap=26;
+    var nodes={src:{x:40,y:top+gap/2,h:H},ads:{x:470,y:top+gap/2,h:H},dtc:{x:900,y:top,h:dtc*scale},amz:{x:900,y:top+dtc*scale+gap,h:amz*scale}};
     var svg=$('#sankey'), out='';
     function link(x0,y0,x1,y1,wd,col,key,cap){var mx=(x0+x1)/2;return '<path class="lnk" data-k="'+key+'" data-cap="'+cap+'" d="M'+x0+' '+(y0+wd/2)+' C'+mx+' '+(y0+wd/2)+' '+mx+' '+(y1+wd/2)+' '+x1+' '+(y1+wd/2)+'" stroke="'+col+'" stroke-width="'+wd.toFixed(1)+'"/>';}
-    var s=nodes.src, m=nodes.meta, t=nodes.tt, d=nodes.dtc, a=nodes.amz;
-    out+=link(s.x+14,s.y,m.x,m.y,meta*scale,'#7B93FF','sm','Meta ads carry '+fmt$(meta)+' of the $60,000 in the example.');
-    out+=link(s.x+14,s.y+meta*scale+gap,t.x,t.y,tt*scale,'#6FE9D2','st','TikTok ads carry '+fmt$(tt)+' of the $60,000 in the example.');
-    out+=link(m.x+14,m.y,d.x,d.y,v.md*scale,'#7B93FF','md','Meta → DTC landing pages: '+fmt$(v.md)+'. The main Meta route.');
-    out+=link(m.x+14,m.y+v.md*scale,a.x,a.y+v.ta*scale,v.ma*scale,'#7B93FF','ma','Meta → Amazon pages: '+fmt$(v.ma)+'.');
-    out+=link(t.x+14,t.y,d.x,d.y+v.md*scale,v.td*scale,'#6FE9D2','td','TikTok → DTC landing pages: '+fmt$(v.td)+'.');
-    out+=link(t.x+14,t.y+v.td*scale,a.x,a.y,v.ta*scale,'#6FE9D2','ta','TikTok → Amazon pages: '+fmt$(v.ta)+'. The main TikTok route.');
+    var s=nodes.src, t=nodes.ads, d=nodes.dtc, a=nodes.amz;
+    out+=link(s.x+14,s.y,t.x,t.y,H,'#6FE9D2','st','All '+fmt$(total)+' in the example runs as TikTok Ads behind the 40 selected videos.');
+    out+=link(t.x+14,t.y,d.x,d.y,dtc*scale,'#E27BB9','td','TikTok Ads → DTC landing pages: '+fmt$(dtc)+'.');
+    out+=link(t.x+14,t.y+dtc*scale,a.x,a.y,amz*scale,'#F0BE5A','ta','TikTok Ads → Amazon pages: '+fmt$(amz)+'.');
     function node(n,col,label,sub,anchor){var tx=anchor==='end'?n.x-12:n.x+26;return '<rect x="'+n.x+'" y="'+n.y+'" width="14" height="'+n.h.toFixed(1)+'" rx="3" fill="'+col+'"/><text x="'+tx+'" y="'+(n.y+n.h/2-2)+'" text-anchor="'+(anchor||'start')+'">'+label+'</text><text class="sub" x="'+tx+'" y="'+(n.y+n.h/2+16)+'" text-anchor="'+(anchor||'start')+'">'+sub+'</text>';}
     out+=node(s,'#000','40 videos','selected by AI');
-    out+=node(m,'#7B93FF','Meta ads',fmt$(meta));
-    out+=node(t,'#6FE9D2','TikTok ads',fmt$(tt));
+    out+=node(t,'#6FE9D2','TikTok Ads',fmt$(total));
     out+=node(d,'#E27BB9','DTC pages',fmt$(dtc),'end');
     out+=node(a,'#F0BE5A','Amazon pages',fmt$(amz),'end');
     svg.innerHTML=out;
