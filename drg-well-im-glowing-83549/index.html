@@ -93,6 +93,12 @@
   .products .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .products .shots img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; }
   .products .shots .set { object-fit: contain; background: #fff; border: 1px solid var(--line); padding: 8px; }
+  .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .trio figure { margin: 0; border: 1px solid var(--line); border-radius: 5px; overflow: hidden; background: #fff; }
+  .trio img { width: 100%; aspect-ratio: 1; object-fit: contain; padding: 10px; }
+  .trio figcaption { border-top: 1px solid var(--line); background: var(--mint-pale); padding: 10px 12px; }
+  .trio figcaption b { display: block; font-size: 15px; font-weight: 800; color: var(--red); }
+  .trio figcaption span { display: block; font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
   .label { font: 10px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
   .chip { font: 500 13px var(--mono); color: var(--green); background: var(--mint-pale); border: 1px solid var(--line); padding: 6px 10px; border-radius: 3px; }
@@ -176,6 +182,11 @@
     .prize { grid-template-columns: 1fr; }
     .prize .fine { grid-column: 1; }
     .found { grid-template-columns: 1fr; }
+    .trio { gap: 6px; }
+    .trio img { padding: 6px; }
+    .trio figcaption { padding: 8px; }
+    .trio figcaption b { font-size: 13px; }
+    .trio figcaption span { font-size: 9px; letter-spacing: .06em; }
     .bonus { grid-template-columns: 1fr; }
     .dates { grid-template-columns: 1fr; }
     .dock p { font-size: 13.5px; }
@@ -248,23 +259,17 @@
 
   <section class="light" id="products">
     <div class="tag-head green">🔴 Joe's 3 favorites</div>
-    <div class="box products">
-      <div class="shots">
-        <img src="red-cream-model.webp" alt="Model holding Dr.G R.E.D Cream" width="531" height="549" loading="lazy">
-        <img class="set" src="glass-skin-set.webp" alt="Dr.G Glass Skin Ritual Set" width="440" height="258" loading="lazy">
+    <div class="box">
+      <div class="label">Featured in Joe's TikTok</div>
+      <div class="trio">
+        <figure><img src="red-cream.webp" alt="Dr.G R.E.D Cream, Clear Soothing Cream" width="640" height="640" loading="lazy"><figcaption><b>RED Cream</b><span>Joe's favorite for the glow</span></figcaption></figure>
+        <figure><img src="red-foam-cleanser.webp" alt="Dr.G R.E.D Cleanser, Clear Soothing Foam" width="640" height="640" loading="lazy"><figcaption><b>RED Foam Cleanser</b><span>Joe is lovin' the foam</span></figcaption></figure>
+        <figure><img src="peeling-gel.webp" alt="Dr.G Brightening Peeling Gel" width="640" height="640" loading="lazy"><figcaption><b>Peeling Gel</b><span>Brightening Peeling Gel</span></figcaption></figure>
       </div>
-      <div>
-        <div class="label">Featured in Joe's TikTok</div>
-        <div class="chips">
-          <span class="chip red">RED Cream</span>
-          <span class="chip red">RED Foam Cleanser</span>
-          <span class="chip red">Peeling Gel</span>
-        </div>
-        <div class="label">All 3 are in both</div>
-        <div class="found">
-          <div><b>7-piece Glass Skin Ritual Set</b><span>Full AM + PM routine</span></div>
-          <div><b>NEW 3-step Reset Routine</b><span>3 steps</span></div>
-        </div>
+      <div class="label" style="margin-top:16px">All 3 are in both</div>
+      <div class="found">
+        <div><b>7-piece Glass Skin Ritual Set</b><span>Full AM + PM routine</span></div>
+        <div><b>NEW 3-step Reset Routine</b><span>3 steps</span></div>
       </div>
     </div>
   </section>
