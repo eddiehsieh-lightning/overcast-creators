@@ -119,6 +119,10 @@
   .pen { background: #fff; color: var(--night); border-radius: 14px; padding: 14px 14px 12px; }
   .pen img { width: 100%; height: auto; }
   .pen b { display: block; font-family: var(--cond); font-weight: 400; font-size: 20px; text-transform: uppercase; letter-spacing: .02em; margin-top: 10px; line-height: 1.05; }
+  .pen .sw { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #CDB8E6; border-radius: 10px; padding: 8px; margin-bottom: 10px; }
+  .pen .sw span { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  .pen .sw img { width: 100%; max-width: 110px; aspect-ratio: 1; object-fit: contain; }
+  .pen .sw i { font-style: normal; font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(18,10,42,.7); }
   .guide { margin-top: 24px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
   .guide img { width: 100%; }
   .guide-cap { color: var(--muted); font-size: 14px; margin-top: 10px; }
@@ -328,32 +332,33 @@
     <div class="wrap">
       <span class="kicker">12 eye-sculpting shade duos</span>
       <h2 class="title">Find your <em>lie</em></h2>
+      <p class="lede">Every shade is a duo: a gel pencil color on one end and a liquid liner on the other. Here's how each one swatches.</p>
       <div class="shade-groups">
         <div class="group b">
           <h3>Brighten</h3>
           <div class="pens">
-            <figure class="pen" style="margin:0"><img src="pen-little-white-lie.webp" alt="Epic Eye Liar in Little White Lie" width="900" height="182" loading="lazy"><b>Little White Lie</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-all-beige.webp" alt="Epic Eye Liar in All-Beige" width="900" height="182" loading="lazy"><b>All-Beige</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-little-white-lie.webp" alt="Little White Lie gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-little-white-lie.webp" alt="Little White Lie liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-little-white-lie.webp" alt="Epic Eye Liar in Little White Lie" width="900" height="182" loading="lazy"><b>Little White Lie</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-all-beige.webp" alt="All-Beige gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-all-beige.webp" alt="All-Beige liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-all-beige.webp" alt="Epic Eye Liar in All-Beige" width="900" height="182" loading="lazy"><b>All-Beige</b></figure>
           </div>
         </div>
         <div class="group h">
           <h3>Highlight</h3>
           <div class="pens">
-            <figure class="pen" style="margin:0"><img src="pen-pink-cognito.webp" alt="Epic Eye Liar in Pink-Cognito" width="900" height="182" loading="lazy"><b>Pink-Cognito</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-blue-or-false.webp" alt="Epic Eye Liar in Blue or False" width="900" height="182" loading="lazy"><b>Blue or False</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-olive-the-truth.webp" alt="Epic Eye Liar in Olive the Truth" width="900" height="182" loading="lazy"><b>Olive the Truth</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-bronze-behavior.webp" alt="Epic Eye Liar in Bronze Behavior" width="900" height="182" loading="lazy"><b>Bronze Behavior</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-purple-trator.webp" alt="Epic Eye Liar in Purple-trator" width="900" height="182" loading="lazy"><b>Purple-trator</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-pink-cognito.webp" alt="Pink-Cognito gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-pink-cognito.webp" alt="Pink-Cognito liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-pink-cognito.webp" alt="Epic Eye Liar in Pink-Cognito" width="900" height="182" loading="lazy"><b>Pink-Cognito</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-blue-or-false.webp" alt="Blue or False gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-blue-or-false.webp" alt="Blue or False liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-blue-or-false.webp" alt="Epic Eye Liar in Blue or False" width="900" height="182" loading="lazy"><b>Blue or False</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-olive-the-truth.webp" alt="Olive the Truth gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-olive-the-truth.webp" alt="Olive the Truth liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-olive-the-truth.webp" alt="Epic Eye Liar in Olive the Truth" width="900" height="182" loading="lazy"><b>Olive the Truth</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-bronze-behavior.webp" alt="Bronze Behavior gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-bronze-behavior.webp" alt="Bronze Behavior liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-bronze-behavior.webp" alt="Epic Eye Liar in Bronze Behavior" width="900" height="182" loading="lazy"><b>Bronze Behavior</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-purple-trator.webp" alt="Purple-trator gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-purple-trator.webp" alt="Purple-trator liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-purple-trator.webp" alt="Epic Eye Liar in Purple-trator" width="900" height="182" loading="lazy"><b>Purple-trator</b></figure>
           </div>
         </div>
         <div class="group s">
           <h3>Smoke</h3>
           <div class="pens">
-            <figure class="pen" style="margin:0"><img src="pen-navy-maybe.webp" alt="Epic Eye Liar in Navy Maybe" width="900" height="182" loading="lazy"><b>Navy Maybe</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-berry-the-evidence.webp" alt="Epic Eye Liar in Berry the Evidence" width="900" height="182" loading="lazy"><b>Berry the Evidence</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-cocoa-cap.webp" alt="Epic Eye Liar in Cocoa Cap" width="900" height="182" loading="lazy"><b>Cocoa Cap</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-brown-der-cover.webp" alt="Epic Eye Liar in Brown-der Cover" width="900" height="182" loading="lazy"><b>Brown-der Cover</b></figure>
-            <figure class="pen" style="margin:0"><img src="pen-blacklist.webp" alt="Epic Eye Liar in Blacklist" width="900" height="182" loading="lazy"><b>Blacklist</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-navy-maybe.webp" alt="Navy Maybe gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-navy-maybe.webp" alt="Navy Maybe liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-navy-maybe.webp" alt="Epic Eye Liar in Navy Maybe" width="900" height="182" loading="lazy"><b>Navy Maybe</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-berry-the-evidence.webp" alt="Berry the Evidence gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-berry-the-evidence.webp" alt="Berry the Evidence liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-berry-the-evidence.webp" alt="Epic Eye Liar in Berry the Evidence" width="900" height="182" loading="lazy"><b>Berry the Evidence</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-cocoa-cap.webp" alt="Cocoa Cap gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-cocoa-cap.webp" alt="Cocoa Cap liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-cocoa-cap.webp" alt="Epic Eye Liar in Cocoa Cap" width="900" height="182" loading="lazy"><b>Cocoa Cap</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-brown-der-cover.webp" alt="Brown-der Cover gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-brown-der-cover.webp" alt="Brown-der Cover liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-brown-der-cover.webp" alt="Epic Eye Liar in Brown-der Cover" width="900" height="182" loading="lazy"><b>Brown-der Cover</b></figure>
+            <figure class="pen" style="margin:0"><div class="sw"><span><img src="sw-gel-blacklist.webp" alt="Blacklist gel pencil swatch" loading="lazy"><i>Gel</i></span><span><img src="sw-liq-blacklist.webp" alt="Blacklist liquid swatch" loading="lazy"><i>Liquid</i></span></div><img src="pen-blacklist.webp" alt="Epic Eye Liar in Blacklist" width="900" height="182" loading="lazy"><b>Blacklist</b></figure>
           </div>
         </div>
       </div>
