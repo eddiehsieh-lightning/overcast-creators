@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Creator Pages · Overcast Creators</title>
+<meta name="description" content="Every Overcast Creators brief, contest and hub, organized by brand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FBF7F4; --paper: #FFFFFF; --plum: #3D0B33; --plum-2: #5A1A4C; --pink: #F7D6E2; --pink-2: #FBE9EF;
+    --ink: #2A1424; --muted: #6E5A68; --line: #EADDE3; --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--cream); color: var(--ink); font-family: 'DM Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.55; }
+  a { color: var(--plum); }
+  h1, h2, h3, p { margin: 0; }
+  .wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+  .top-bar { position: sticky; top: 0; z-index: 20; background: rgba(251,247,244,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .top-bar .wrap { display: flex; align-items: center; gap: 16px; min-height: 64px; }
+  .logo { text-decoration: none; display: inline-flex; align-items: baseline; gap: 8px; }
+  .logo b { font-weight: 800; letter-spacing: .02em; color: var(--plum); font-size: 19px; background: linear-gradient(transparent 55%, var(--pink) 55%); padding: 0 2px; }
+  .logo span { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--plum-2); font-weight: 600; }
+  .top-bar .home { margin-left: auto; font-size: 14px; font-weight: 600; text-decoration: none; background: var(--plum); color: #fff; padding: 9px 16px; border-radius: 999px; }
+  .hero { padding: clamp(36px, 6vw, 72px) 0 18px; }
+  .pill { display: inline-block; background: var(--pink); color: var(--plum); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; }
+  .hero h1 { font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 5.6vw, 64px); line-height: 1.02; letter-spacing: -.015em; margin-top: 16px; color: var(--plum); }
+  .hero h1 b { font-weight: 700; }
+  .hero p { color: var(--muted); font-size: 17px; margin-top: 12px; max-width: 620px; }
+  .controls { position: sticky; top: 64px; z-index: 15; background: var(--cream); padding: 14px 0 12px; border-bottom: 1px solid var(--line); }
+  .tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { flex: none; font: 600 14px 'DM Sans', sans-serif; color: var(--plum); background: var(--paper); border: 1.5px solid var(--line); border-radius: 999px; padding: 9px 16px; cursor: pointer; white-space: nowrap; }
+  .tab span { display: inline-block; min-width: 22px; margin-left: 4px; padding: 1px 7px; border-radius: 999px; background: var(--pink-2); font-size: 12px; text-align: center; }
+  .tab:hover { border-color: var(--plum-2); }
+  .tab[aria-selected="true"] { background: var(--plum); border-color: var(--plum); color: #fff; }
+  .tab[aria-selected="true"] span { background: rgba(255,255,255,.2); }
+  .search { margin-top: 10px; display: flex; align-items: center; gap: 10px; background: var(--paper); border: 1.5px solid var(--line); border-radius: 999px; padding: 0 16px; max-width: 460px; }
+  .search input { flex: 1; border: 0; outline: 0; background: transparent; font: 15px 'DM Sans', sans-serif; padding: 10px 0; color: var(--ink); min-width: 0; }
+  .search:focus-within { border-color: var(--plum-2); }
+  main { padding: 8px 0 64px; }
+  .panel { padding-top: 28px; scroll-margin-top: 170px; }
+  .panel-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 18px; margin-bottom: 6px; }
+  .panel-head h2 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: clamp(26px, 3vw, 34px); color: var(--plum); }
+  .subnav { display: flex; flex-wrap: wrap; gap: 6px; }
+  .subnav-item { font-size: 12.5px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; background: var(--paper); }
+  .subnav-item b { color: var(--plum); }
+  .typegroup { margin-top: 18px; }
+  .typehead { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+  .typehead span { color: var(--plum); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 18px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .card:hover { border-color: #D7BFCB; box-shadow: 0 10px 24px -18px rgba(61,11,51,.45); }
+  .card .top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .type { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--plum); background: var(--pink-2); border-radius: 999px; padding: 3px 9px; }
+  .badge { font-size: 11px; font-weight: 700; color: #fff; background: var(--plum-2); border-radius: 999px; padding: 3px 9px; }
+  .m-brand { font-size: 12px; color: var(--muted); }
+  .card h3 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 21px; line-height: 1.2; }
+  .card h3 a { text-decoration: none; color: var(--plum); }
+  .card h3 a:hover { text-decoration: underline; }
+  .desc { font-size: 14.5px; color: #4B3846; }
+  .prod { font-size: 13px; color: var(--muted); }
+  .prod b { color: var(--ink); font-weight: 600; margin-right: 4px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 4px; }
+  .meta span { font-size: 12px; font-weight: 600; color: var(--plum-2); border: 1px solid var(--line); border-radius: 8px; padding: 3px 8px; }
+  .actions { display: flex; gap: 8px; margin-top: 6px; }
+  .open { font-size: 14px; font-weight: 700; text-decoration: none; background: var(--plum); color: #fff; padding: 9px 14px; border-radius: 999px; }
+  .open:hover { background: var(--plum-2); }
+  .copy { font: 600 14px 'DM Sans', sans-serif; color: var(--plum); background: transparent; border: 1.5px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
+  .copy:hover { border-color: var(--plum-2); }
+  .host { font-size: 12px; color: #9A8693; overflow-wrap: anywhere; }
+  .empty { display: none; padding: 40px 0; color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 22px 0 34px; color: var(--muted); font-size: 13px; }
+  .js .panel[hidden], .card[hidden], .typegroup[hidden] { display: none; }
+  @media (max-width: 560px) {
+    .wrap { width: calc(100% - 32px); }
+    .top-bar .home { display: none; }
+    .grid { grid-template-columns: 1fr; }
+    .controls { top: 64px; }
+  }
+</style>
+</head>
+<body>
+<header class="top-bar">
+  <div class="wrap">
+    <a class="logo" href="../"><b>OVERCAST</b><span>Creators</span></a>
+    <a class="home" href="../">Overcast Creators home</a>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <span class="pill">Creator pages</span>
+  <h1>Every brief, contest and hub, <b>by brand.</b></h1>
+  <p>48 live pages on overcastcreators.com. Pick a brand tab, search, then open the page or copy its link to send to a creator.</p>
+</div>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Brands"><button type="button" role="tab" class="tab" data-tab="all" aria-selected="true">All <span>48</span></button><button type="button" role="tab" class="tab" data-tab="loreal-paris" aria-selected="false">L&#x27;Oréal Paris <span>24</span></button><button type="button" role="tab" class="tab" data-tab="nyx" aria-selected="false">NYX Professional Makeup <span>4</span></button><button type="button" role="tab" class="tab" data-tab="dr-g" aria-selected="false">Dr.G <span>17</span></button><button type="button" role="tab" class="tab" data-tab="other" aria-selected="false">Demos &amp; more <span>3</span></button></div>
+    <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="q" placeholder="Search pages, products, codes…" aria-label="Search pages"></label>
+  </div>
+</div>
+
+<main class="wrap">
+    <section class="panel" id="loreal-paris" data-panel="loreal-paris" aria-label="L&#x27;Oréal Paris">
+      <div class="panel-head">
+        <h2>L&#x27;Oréal Paris</h2>
+        <div class="subnav"><span class="subnav-item">Contest <b>1</b></span><span class="subnav-item">Product brief <b>11</b></span><span class="subnav-item">Bundle brief <b>11</b></span><span class="subnav-item">Creator hub <b>1</b></span></div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Contests <span>1</span></h3>
+        <div class="grid">
+        <article class="card" data-search="holiday creator challenge l&#x27;oréal paris contest two challenges on tiktok shop us: $5,000 in cash prizes and a designer luxury bag won on gmv, plus a chance at a trip to paris for the top gmv driver at $25,000+. run by overcast digital. l&#x27;oréal paris 2026 holiday advent calendar (must-feature); 5 priority bundles; 20 priority singles nov 19 – dec 31; winners jan 5 83536">
+          <div class="top"><span class="type">Contest</span></div>
+          <h3><a href="https://overcastcreators.com/holiday-creator-challenge-83536/" target="_blank" rel="noopener">Holiday Creator Challenge</a></h3>
+          <p class="desc">Two challenges on TikTok Shop US: $5,000 in cash prizes and a designer luxury bag won on GMV, plus a chance at a trip to Paris for the top GMV driver at $25,000+. Run by Overcast Digital.</p>
+          <p class="prod"><b>Products</b> L&#x27;Oréal Paris 2026 Holiday Advent Calendar (must-feature); 5 priority bundles; 20 priority singles</p>
+          <div class="meta"><span class="m-time">Nov 19 – Dec 31; winners Jan 5</span><span class="m-code">#83536</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/holiday-creator-challenge-83536/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/holiday-creator-challenge-83536/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/holiday-creator-challenge-83536</div>
+        </article>
+        </div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Product briefs <span>11</span></h3>
+        <div class="grid">
+        <article class="card" data-search="brow tubes l&#x27;oréal paris product brief new launch creator brief (&quot;fuller brows, always on&quot;): &quot;me but better&quot; direction, brow routine, optional stitch, product and magnetubes benefits, scope, dos and don&#x27;ts. 1 self-captured tiktok, 15–30 seconds. brow tubes 48h tubing brow gel, 7 shades (srp $13.99 / edlp $10.99) go live dec 1 83548">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/brow-tubes-83548/" target="_blank" rel="noopener">Brow Tubes</a></h3>
+          <p class="desc">New launch creator brief (&quot;Fuller brows, always on&quot;): &quot;me but better&quot; direction, brow routine, optional stitch, product and Magnetubes benefits, scope, dos and don&#x27;ts. 1 self-captured TikTok, 15–30 seconds.</p>
+          <p class="prod"><b>Products</b> Brow Tubes 48H Tubing Brow Gel, 7 shades (SRP $13.99 / EDLP $10.99)</p>
+          <div class="meta"><span class="m-time">Go live Dec 1</span><span class="m-code">#83548</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/brow-tubes-83548/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/brow-tubes-83548/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/brow-tubes-83548</div>
+        </article>
+        <article class="card" data-search="cera glass lip treatment l&#x27;oréal paris product brief pre-launch creator brief (&quot;roll. restore. shine.&quot;): &quot;what&#x27;s on her lips?&quot; kendall reveal direction, optional kendall stitch, product and applicator benefits, scope, dos and don&#x27;ts. 1 self-captured tiktok, 15–30 seconds. cera glass hydrating lip treatment go live tbd 83547">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/cera-glass-83547/" target="_blank" rel="noopener">Cera Glass Lip Treatment</a></h3>
+          <p class="desc">Pre-launch creator brief (&quot;Roll. Restore. Shine.&quot;): &quot;What&#x27;s on her lips?&quot; Kendall reveal direction, optional Kendall stitch, product and applicator benefits, scope, dos and don&#x27;ts. 1 self-captured TikTok, 15–30 seconds.</p>
+          <p class="prod"><b>Products</b> Cera Glass Hydrating Lip Treatment</p>
+          <div class="meta"><span class="m-time">Go live TBD</span><span class="m-code">#83547</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/cera-glass-83547/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/cera-glass-83547/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/cera-glass-83547</div>
+        </article>
+        <article class="card" data-search="extensionist lash tubes l&#x27;oréal paris product brief new launch creator brief (&quot;always on. easy off.&quot;): tubing mascara direction, routine, optional stitch, product and tubing-tech benefits, scope, dos and don&#x27;ts. 1 self-captured tiktok, 15–30 seconds. extensionist lash tubes, magnetic black (msrp $15.99) go live dec 10 83546">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/extensionist-lash-tubes-83546/" target="_blank" rel="noopener">Extensionist Lash Tubes</a></h3>
+          <p class="desc">New launch creator brief (&quot;Always on. Easy off.&quot;): tubing mascara direction, routine, optional stitch, product and tubing-tech benefits, scope, dos and don&#x27;ts. 1 self-captured TikTok, 15–30 seconds.</p>
+          <p class="prod"><b>Products</b> Extensionist Lash Tubes, Magnetic Black (MSRP $15.99)</p>
+          <div class="meta"><span class="m-time">Go live Dec 10</span><span class="m-code">#83546</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/extensionist-lash-tubes-83546/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/extensionist-lash-tubes-83546/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/extensionist-lash-tubes-83546</div>
+        </article>
+        <article class="card" data-search="collagen rich skin gold mask l&#x27;oréal paris product brief new launch creator brief for the first-ever gold hydrogel mask (&quot;rich skin in 90 minutes&quot;): 90-minute glow direction, ritual, optional stitch, product benefits and how-to, scope, dos and don&#x27;ts. 1 self-captured tiktok, 15–30 seconds. collagen rich skin gold hydrogel mask (tiktok shop exclusive) go live december 2026 83545">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/gold-mask-83545/" target="_blank" rel="noopener">Collagen Rich Skin Gold Mask</a></h3>
+          <p class="desc">New launch creator brief for the first-ever gold hydrogel mask (&quot;Rich skin in 90 minutes&quot;): 90-minute glow direction, ritual, optional stitch, product benefits and how-to, scope, dos and don&#x27;ts. 1 self-captured TikTok, 15–30 seconds.</p>
+          <p class="prod"><b>Products</b> Collagen Rich Skin Gold Hydrogel Mask (TikTok Shop exclusive)</p>
+          <div class="meta"><span class="m-time">Go live December 2026</span><span class="m-code">#83545</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/gold-mask-83545/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/gold-mask-83545/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/gold-mask-83545</div>
+        </article>
+        <article class="card" data-search="infallible magnet primer l&#x27;oréal paris product brief creator brief for the infallible 36h magnet primer launch: claims, benefits, q&amp;a, four creator angles and trend themes. infallible 36h magnet primer ($11.99) 2027 launch 83537">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/magnet-primer-83537/" target="_blank" rel="noopener">Infallible Magnet Primer</a></h3>
+          <p class="desc">Creator brief for the Infallible 36H Magnet Primer launch: claims, benefits, Q&amp;A, four creator angles and trend themes.</p>
+          <p class="prod"><b>Products</b> Infallible 36H Magnet Primer ($11.99)</p>
+          <div class="meta"><span class="m-time">2027 launch</span><span class="m-code">#83537</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/magnet-primer-83537/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/magnet-primer-83537/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/magnet-primer-83537</div>
+        </article>
+        <article class="card" data-search="collagen moisture filler l&#x27;oréal paris product brief merged collagen duo brief: shared products, claims, scope and rules, plus 5 audience tabs (night life grwm, muas, trend adapters + beautytok, fashion, glassy makeup prep). 3 self-captured tiktoks, 15–30 seconds. collagen moisture filler bounce serum; collagen moisture filler moisturizer go live dec 2026 83531">
+          <div class="top"><span class="type">Product brief</span><span class="badge">5 audience tabs</span></div>
+          <h3><a href="https://overcastcreators.com/collagen-moisture-filler-83531/" target="_blank" rel="noopener">Collagen Moisture Filler</a></h3>
+          <p class="desc">Merged Collagen duo brief: shared products, claims, scope and rules, plus 5 audience tabs (night life GRWM, MUAs, trend adapters + BeautyTok, fashion, glassy makeup prep). 3 self-captured TikToks, 15–30 seconds.</p>
+          <p class="prod"><b>Products</b> Collagen Moisture Filler Bounce Serum; Collagen Moisture Filler Moisturizer</p>
+          <div class="meta"><span class="m-time">Go live Dec 2026</span><span class="m-code">#83531</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/collagen-moisture-filler-83531/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/collagen-moisture-filler-83531/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/collagen-moisture-filler-83531</div>
+        </article>
+        <article class="card" data-search="midnight cream l&#x27;oréal paris product brief merged midnight cream brief (&quot;get the skin of your dreams with midnight cream&quot;): shared product, scope and rules, plus 4 audience tabs (self-care, luxe for less, sensitive skin, new moms). 3 self-captured tiktoks, 15–45 seconds. midnight cream go live dec 2026 83527">
+          <div class="top"><span class="type">Product brief</span><span class="badge">4 audience tabs</span></div>
+          <h3><a href="https://overcastcreators.com/midnight-cream-83527/" target="_blank" rel="noopener">Midnight Cream</a></h3>
+          <p class="desc">Merged Midnight Cream brief (&quot;Get the skin of your dreams with Midnight Cream&quot;): shared product, scope and rules, plus 4 audience tabs (self-care, luxe for less, sensitive skin, new moms). 3 self-captured TikToks, 15–45 seconds.</p>
+          <p class="prod"><b>Products</b> Midnight Cream</p>
+          <div class="meta"><span class="m-time">Go live Dec 2026</span><span class="m-code">#83527</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/midnight-cream-83527/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/midnight-cream-83527/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/midnight-cream-83527</div>
+        </article>
+        <article class="card" data-search="revitalift triple power l&#x27;oréal paris product brief merged triple power brief: shared product, claims, scope and rules, plus 7 audience tabs (glp-1 users, glp-1 experts, menopausal, general anti-aging, busy professionals, busy moms, experts) with their hooks and direction. 3 self-captured tiktoks, 15–30 seconds. revitalift triple power anti-aging moisturizer go live dec 2026 83520">
+          <div class="top"><span class="type">Product brief</span><span class="badge">7 audience tabs</span></div>
+          <h3><a href="https://overcastcreators.com/revitalift-triple-power-83520/" target="_blank" rel="noopener">RevitaLift Triple Power</a></h3>
+          <p class="desc">Merged Triple Power brief: shared product, claims, scope and rules, plus 7 audience tabs (GLP-1 users, GLP-1 experts, menopausal, general anti-aging, busy professionals, busy moms, experts) with their hooks and direction. 3 self-captured TikToks, 15–30 seconds.</p>
+          <p class="prod"><b>Products</b> RevitaLift Triple Power Anti-Aging Moisturizer</p>
+          <div class="meta"><span class="m-time">Go live Dec 2026</span><span class="m-code">#83520</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/revitalift-triple-power-83520/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/revitalift-triple-power-83520/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/revitalift-triple-power-83520</div>
+        </article>
+        <article class="card" data-search="midnight cream l&#x27;oréal paris product brief creative brief for midnight cream (&quot;act tonight. glow tomorrow.&quot;): 1 self-captured tiktok, 15–45 seconds, nighttime-ritual angle. midnight cream live now 83510">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://lop-midnight-cream-83510.overcastcreators.com" target="_blank" rel="noopener">Midnight Cream</a></h3>
+          <p class="desc">Creative brief for Midnight Cream (&quot;Act tonight. Glow tomorrow.&quot;): 1 self-captured TikTok, 15–45 seconds, nighttime-ritual angle.</p>
+          <p class="prod"><b>Products</b> Midnight Cream</p>
+          <div class="meta"><span class="m-time">Live now</span><span class="m-code">#83510</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-midnight-cream-83510.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-midnight-cream-83510.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-midnight-cream-83510.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="revitalift triple power l&#x27;oréal paris product brief creative brief for the revitalift triple power anti-aging moisturizer relaunch on tiktok shop. revitalift triple power anti-aging moisturizer live now, runs through december 83508">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://lop-revitalize-brief-83508.overcastcreators.com" target="_blank" rel="noopener">Revitalift Triple Power</a></h3>
+          <p class="desc">Creative brief for the Revitalift Triple Power Anti-Aging Moisturizer relaunch on TikTok Shop.</p>
+          <p class="prod"><b>Products</b> Revitalift Triple Power Anti-Aging Moisturizer</p>
+          <div class="meta"><span class="m-time">Live now, runs through December</span><span class="m-code">#83508</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-revitalize-brief-83508.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-revitalize-brief-83508.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-revitalize-brief-83508.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="elvive extraordinary oil l&#x27;oréal paris product brief creative brief for the us launch of elvive extraordinary oil on tiktok shop. elvive extraordinary oil live nov 1, 2026 ">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://lop-elvive-brief.overcastcreators.com" target="_blank" rel="noopener">Elvive Extraordinary Oil</a></h3>
+          <p class="desc">Creative brief for the US launch of Elvive Extraordinary Oil on TikTok Shop.</p>
+          <p class="prod"><b>Products</b> Elvive Extraordinary Oil</p>
+          <div class="meta"><span class="m-time">Live Nov 1, 2026</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-elvive-brief.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-elvive-brief.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-elvive-brief.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Bundle briefs <span>11</span></h3>
+        <div class="grid">
+        <article class="card" data-search="pretty girl bundle l&#x27;oréal paris bundle brief open advocacy brief for the pretty girl bundle (&quot;basic to breathtaking.&quot;): two-step liner + lip oil direction, content ideas, product benefits and how-to, 3 self-captured tiktoks of 15–45 seconds, ftc and posting must-haves, dos and don&#x27;ts. blurfiller blurring lip contour; plump ambition ph hyaluron lip oil (0.16 fl oz, 4 shades); free makeup bag (limited offer) go-live tbd 83541">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://overcastcreators.com/pretty-girl-bundle-83541/" target="_blank" rel="noopener">Pretty Girl Bundle</a></h3>
+          <p class="desc">Open advocacy brief for the Pretty Girl Bundle (&quot;Basic to breathtaking.&quot;): two-step liner + lip oil direction, content ideas, product benefits and how-to, 3 self-captured TikToks of 15–45 seconds, FTC and posting must-haves, dos and don&#x27;ts.</p>
+          <p class="prod"><b>Products</b> Blurfiller Blurring Lip Contour; Plump Ambition pH Hyaluron Lip Oil (0.16 fl oz, 4 shades); free makeup bag (limited offer)</p>
+          <div class="meta"><span class="m-time">Go-live TBD</span><span class="m-code">#83541</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/pretty-girl-bundle-83541/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/pretty-girl-bundle-83541/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/pretty-girl-bundle-83541</div>
+        </article>
+        <article class="card" data-search="the fresh glow l&#x27;oréal paris bundle brief creative brief for the fresh glow bundle: 7 essentials across lips, hair, face, brows and lashes, plus a free red makeup bag. tiktok shop exclusive. paradise blurfiller lip contour; everpure iron sleek coat; infallible 3-second setting mist; extensionist mascara; collagen moisture filler bounce serum; true match lumi glotion; infallible 24hr brow lamination gel  83518">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-fresh-glow-83518.overcastcreators.com" target="_blank" rel="noopener">The Fresh Glow</a></h3>
+          <p class="desc">Creative brief for the Fresh Glow bundle: 7 essentials across lips, hair, face, brows and lashes, plus a free red makeup bag. TikTok Shop exclusive.</p>
+          <p class="prod"><b>Products</b> Paradise Blurfiller Lip Contour; EverPure Iron Sleek Coat; Infallible 3-Second Setting Mist; Extensionist Mascara; Collagen Moisture Filler Bounce Serum; True Match Lumi Glotion; Infallible 24HR Brow Lamination Gel</p>
+          <div class="meta"><span class="m-code">#83518</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-fresh-glow-83518.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-fresh-glow-83518.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-fresh-glow-83518.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="the effortless edit l&#x27;oréal paris bundle brief creative brief for the effortless edit: a 5-piece french-inspired routine bundle plus a free red makeup bag. tiktok shop exclusive. paradise blurfiller lip contour; plump ambition ph lip oil; extensionist mascara; collagen moisture filler moisturizer; revitalift triple power eye bag instant eraser  83517">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-effortless-edit-83517.overcastcreators.com" target="_blank" rel="noopener">The Effortless Edit</a></h3>
+          <p class="desc">Creative brief for the Effortless Edit: a 5-piece French-inspired routine bundle plus a free red makeup bag. TikTok Shop exclusive.</p>
+          <p class="prod"><b>Products</b> Paradise Blurfiller Lip Contour; Plump Ambition PH Lip Oil; Extensionist Mascara; Collagen Moisture Filler Moisturizer; Revitalift Triple Power Eye Bag Instant Eraser</p>
+          <div class="meta"><span class="m-code">#83517</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-effortless-edit-83517.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-effortless-edit-83517.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-effortless-edit-83517.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="the icons l&#x27;oréal paris bundle brief creative brief for the icons: 7 l&#x27;oréal paris best-sellers plus a free red makeup bag. tiktok shop exclusive. extensionist mascara; infallible setting mist; collagen serum; lumi bronzer stick; iron sleek coat; plump ambition lip oil; faux brow october 2026 83516">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-icons-bundle-83516.overcastcreators.com" target="_blank" rel="noopener">The Icons</a></h3>
+          <p class="desc">Creative brief for The Icons: 7 L&#x27;Oréal Paris best-sellers plus a free red makeup bag. TikTok Shop exclusive.</p>
+          <p class="prod"><b>Products</b> Extensionist Mascara; Infallible Setting Mist; Collagen Serum; Lumi Bronzer Stick; Iron Sleek Coat; Plump Ambition Lip Oil; Faux Brow</p>
+          <div class="meta"><span class="m-time">October 2026</span><span class="m-code">#83516</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-icons-bundle-83516.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-icons-bundle-83516.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-icons-bundle-83516.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="36h jet set duo l&#x27;oréal paris bundle brief creative brief for the jet set duo: the infallible 3-second setting mist in xl and travel size. tiktok shop exclusive, one per customer. infallible 3-second setting mist (xl + travel) october 2026 83515">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-jet-set-duo-83515.overcastcreators.com" target="_blank" rel="noopener">36H Jet Set Duo</a></h3>
+          <p class="desc">Creative brief for the Jet Set Duo: the Infallible 3-Second Setting Mist in XL and travel size. TikTok Shop exclusive, one per customer.</p>
+          <p class="prod"><b>Products</b> Infallible 3-Second Setting Mist (XL + travel)</p>
+          <div class="meta"><span class="m-time">October 2026</span><span class="m-code">#83515</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-jet-set-duo-83515.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-jet-set-duo-83515.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-jet-set-duo-83515.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="stay put power duo l&#x27;oréal paris bundle brief creative brief for the stay put power duo: setting mist (36h) and loose setting powder (24h). tiktok shop exclusive. infallible 3-second setting mist; infallible blur-fection loose setting powder  83514">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-stay-put-power-duo-83514.overcastcreators.com" target="_blank" rel="noopener">Stay Put Power Duo</a></h3>
+          <p class="desc">Creative brief for the Stay Put Power Duo: setting mist (36H) and loose setting powder (24H). TikTok Shop exclusive.</p>
+          <p class="prod"><b>Products</b> Infallible 3-Second Setting Mist; Infallible Blur-fection Loose Setting Powder</p>
+          <div class="meta"><span class="m-code">#83514</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-stay-put-power-duo-83514.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-stay-put-power-duo-83514.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-stay-put-power-duo-83514.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="advent calendar l&#x27;oréal paris bundle brief creative brief for the l&#x27;oréal paris advent calendar: 12 full-size products behind 12 doors. blur-fection setting powder; 3-second setting mist; lumi le glass highlighter; telescopic, panorama and voluminous primer mascaras; haute couleur kohl liner; 24hr brow lamination; plump ambition lip oil shimmer; colour riche satin lipstick; colour riche lip liner; blurfiller lip contour october 2026 83511">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-advent-83511.overcastcreators.com" target="_blank" rel="noopener">Advent Calendar</a></h3>
+          <p class="desc">Creative brief for the L&#x27;Oréal Paris Advent Calendar: 12 full-size products behind 12 doors.</p>
+          <p class="prod"><b>Products</b> Blur-fection Setting Powder; 3-Second Setting Mist; Lumi Le Glass Highlighter; Telescopic, Panorama and Voluminous Primer mascaras; Haute Couleur Kohl Liner; 24HR Brow Lamination; Plump Ambition Lip Oil Shimmer; Colour Riche Satin Lipstick; Colour Riche Lip Liner; Blurfiller Lip Contour</p>
+          <div class="meta"><span class="m-time">October 2026</span><span class="m-code">#83511</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-advent-83511.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-advent-83511.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-advent-83511.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="you&#x27;re totally worth it l&#x27;oréal paris bundle brief creative brief for you&#x27;re totally worth it: a 4-piece pink look bundle (flush, lashes, glossy lip) plus a free makeup bag. paradise blurfiller lip contour; plump ambition hyaluron lip oil; true match hyaluron tinted balm; volume liberté mascara goes live nov 2, 2026 83509">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-your-worth-it-83509.overcastcreators.com" target="_blank" rel="noopener">You&#x27;re Totally Worth It</a></h3>
+          <p class="desc">Creative brief for You&#x27;re Totally Worth It: a 4-piece pink look bundle (flush, lashes, glossy lip) plus a free makeup bag.</p>
+          <p class="prod"><b>Products</b> Paradise Blurfiller Lip Contour; Plump Ambition Hyaluron Lip Oil; True Match Hyaluron Tinted Balm; Volume Liberté Mascara</p>
+          <div class="meta"><span class="m-time">Goes live Nov 2, 2026</span><span class="m-code">#83509</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-your-worth-it-83509.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-your-worth-it-83509.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-your-worth-it-83509.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="dimitris&#x27; red carpet styling staples (hair duo) l&#x27;oréal paris bundle brief creative brief for a 2-piece hair bundle: shine and hold. tiktok shop exclusive. elnett satin extra strong hold unscented hair spray; extraordinary oil  ">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-hair-duo.overcastcreators.com" target="_blank" rel="noopener">Dimitris&#x27; Red Carpet Styling Staples (hair duo)</a></h3>
+          <p class="desc">Creative brief for a 2-piece hair bundle: shine and hold. TikTok Shop exclusive.</p>
+          <p class="prod"><b>Products</b> Elnett Satin Extra Strong Hold Unscented Hair Spray; Extraordinary Oil</p>
+          <div class="meta"></div>
+          <div class="actions">
+            <a class="open" href="https://lop-hair-duo.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-hair-duo.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-hair-duo.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="dimitris&#x27; signature sleek (hair trio) l&#x27;oréal paris bundle brief creative brief for a 3-piece hair bundle for smooth, frizz-free hair: sleek, shine, hold. elnett satin hair spray; extraordinary oil; everpure iron sleek  ">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-sleek-shine-trio.overcastcreators.com" target="_blank" rel="noopener">Dimitris&#x27; Signature Sleek (hair trio)</a></h3>
+          <p class="desc">Creative brief for a 3-piece hair bundle for smooth, frizz-free hair: sleek, shine, hold.</p>
+          <p class="prod"><b>Products</b> Elnett Satin Hair Spray; Extraordinary Oil; EverPure Iron Sleek</p>
+          <div class="meta"></div>
+          <div class="actions">
+            <a class="open" href="https://lop-sleek-shine-trio.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-sleek-shine-trio.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-sleek-shine-trio.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="dimitris&#x27; slickback saviors (hair trio) l&#x27;oréal paris bundle brief creative brief for a 3-piece hair bundle for fuller-looking hair: fill, shine, hold. magic filler; elnett satin hair spray; extraordinary oil  ">
+          <div class="top"><span class="type">Bundle brief</span></div>
+          <h3><a href="https://lop-hair-trio.overcastcreators.com" target="_blank" rel="noopener">Dimitris&#x27; Slickback Saviors (hair trio)</a></h3>
+          <p class="desc">Creative brief for a 3-piece hair bundle for fuller-looking hair: fill, shine, hold.</p>
+          <p class="prod"><b>Products</b> Magic Filler; Elnett Satin Hair Spray; Extraordinary Oil</p>
+          <div class="meta"></div>
+          <div class="actions">
+            <a class="open" href="https://lop-hair-trio.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-hair-trio.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-hair-trio.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Creator hubs <span>1</span></h3>
+        <div class="grid">
+        <article class="card" data-search="volume liberté launch hub l&#x27;oréal paris creator hub creator hub for the volume liberté mascara launch: hooks, shot list and sample requests. 3-week tiktok shop exclusive before national retail. volume liberté mascara ($15.99 srp) live oct 8 83505">
+          <div class="top"><span class="type">Creator hub</span></div>
+          <h3><a href="https://lop-liberte-83505.overcastcreators.com" target="_blank" rel="noopener">Volume Liberté launch hub</a></h3>
+          <p class="desc">Creator hub for the Volume Liberté mascara launch: hooks, shot list and sample requests. 3-week TikTok Shop exclusive before national retail.</p>
+          <p class="prod"><b>Products</b> Volume Liberté Mascara ($15.99 SRP)</p>
+          <div class="meta"><span class="m-time">Live Oct 8</span><span class="m-code">#83505</span></div>
+          <div class="actions">
+            <a class="open" href="https://lop-liberte-83505.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://lop-liberte-83505.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lop-liberte-83505.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section class="panel" id="nyx" data-panel="nyx" aria-label="NYX Professional Makeup">
+      <div class="panel-head">
+        <h2>NYX Professional Makeup</h2>
+        <div class="subnav"><span class="subnav-item">Product brief <b>4</b></span></div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Product briefs <span>4</span></h3>
+        <div class="grid">
+        <article class="card" data-search="epic eye liar nyx professional makeup product brief creator brief for the epic eye liar dual-sided liner (precise liquid + gel pencil): launch video, claims, 3 ways to eye lie (brighten / highlight / smoke), 12 shade duos with gel + liquid swatches and pens, 3 hooks with copy buttons, the visual hook, and the nyx creator community lark qr. epic eye liar dual-sided liner, 12 shades ($13 per the hook)  83550">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/epic-eye-liar-83550/" target="_blank" rel="noopener">Epic Eye Liar</a></h3>
+          <p class="desc">Creator brief for the Epic Eye Liar dual-sided liner (precise liquid + gel pencil): launch video, claims, 3 ways to eye lie (Brighten / Highlight / Smoke), 12 shade duos with gel + liquid swatches and pens, 3 hooks with copy buttons, the visual hook, and the NYX Creator Community Lark QR.</p>
+          <p class="prod"><b>Products</b> Epic Eye Liar dual-sided liner, 12 shades ($13 per the hook)</p>
+          <div class="meta"><span class="m-code">#83550</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/epic-eye-liar-83550/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/epic-eye-liar-83550/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/epic-eye-liar-83550</div>
+        </article>
+        <article class="card" data-search="rithickulous brow volume mousse nyx professional makeup product brief tiktok shop affiliate brief for rithickulous brow: about and formula, 8 shades with product photos, content ideas, 3 example creator styles, content guidelines with verbal disclosure, and the lark creator chat qr. rithickulous brow volume mousse (msrp $12, 8 shades)  83540">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/rithickulous-brow-83540/" target="_blank" rel="noopener">Rithickulous Brow Volume Mousse</a></h3>
+          <p class="desc">TikTok Shop affiliate brief for Rithickulous Brow: about and formula, 8 shades with product photos, content ideas, 3 example creator styles, content guidelines with verbal disclosure, and the Lark creator chat QR.</p>
+          <p class="prod"><b>Products</b> Rithickulous Brow Volume Mousse (MSRP $12, 8 shades)</p>
+          <div class="meta"><span class="m-code">#83540</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/rithickulous-brow-83540/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/rithickulous-brow-83540/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/rithickulous-brow-83540</div>
+        </article>
+        <article class="card" data-search="smushy sos! hydrating lip mask nyx professional makeup product brief creator brief for the smushy sos! launch: about and claims, main objective and message, 8 shades with slim lip pencil pairings, 7 hooks, filming do&#x27;s and don&#x27;ts, disclosure examples and video specs. smushy sos! hydrating lip mask ($13, 8 shades) launches 7/29 83539">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/smushy-sos-83539/" target="_blank" rel="noopener">Smushy SOS! Hydrating Lip Mask</a></h3>
+          <p class="desc">Creator brief for the Smushy SOS! launch: about and claims, main objective and message, 8 shades with Slim Lip Pencil pairings, 7 hooks, filming do&#x27;s and don&#x27;ts, disclosure examples and video specs.</p>
+          <p class="prod"><b>Products</b> Smushy SOS! Hydrating Lip Mask ($13, 8 shades)</p>
+          <div class="meta"><span class="m-time">Launches 7/29</span><span class="m-code">#83539</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/smushy-sos-83539/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/smushy-sos-83539/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/smushy-sos-83539</div>
+        </article>
+        <article class="card" data-search="stain loud stain &amp; gloss combo nyx professional makeup product brief creator brief for stain loud: three themes, how to use both ends, all 20 shades, four example video formats with hooks, content guidelines and disclosures, and the lark creator chat qr. stain loud stain &amp; gloss combo ($15, pid 1732755403335700808)  83538">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://overcastcreators.com/stain-loud-83538/" target="_blank" rel="noopener">Stain Loud Stain &amp; Gloss Combo</a></h3>
+          <p class="desc">Creator brief for Stain Loud: three themes, how to use both ends, all 20 shades, four example video formats with hooks, content guidelines and disclosures, and the Lark creator chat QR.</p>
+          <p class="prod"><b>Products</b> Stain Loud Stain &amp; Gloss Combo ($15, PID 1732755403335700808)</p>
+          <div class="meta"><span class="m-code">#83538</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/stain-loud-83538/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/stain-loud-83538/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/stain-loud-83538</div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section class="panel" id="dr-g" data-panel="dr-g" aria-label="Dr.G">
+      <div class="panel-head">
+        <h2>Dr.G</h2>
+        <div class="subnav"><span class="subnav-item">Contest <b>3</b></span><span class="subnav-item">Product brief <b>7</b></span><span class="subnav-item">Creator hub <b>2</b></span><span class="subnav-item">Launch offer <b>4</b></span><span class="subnav-item">Demo <b>1</b></span></div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Contests <span>3</span></h3>
+        <div class="grid">
+        <article class="card" data-search="dr.g × joe jonas: well i&#x27;m glowing challenge dr. g contest stitch or green screen joe jonas&#x27;s dr.g tiktok 3+ times (3 options with timestamps) using the glass skin ritual set or the new 3-step reset routine. prizes: $10,000 highest gmv (min. $20,000), $5,000 most shoppable stitches, $3,000 second-highest gmv, $2,000 extra entry. red cream, red foam cleanser, peeling gel; 7-piece glass skin ritual set or 3-step reset routine dec 4 – 31; submit by dec 31 83549">
+          <div class="top"><span class="type">Contest</span></div>
+          <h3><a href="https://overcastcreators.com/drg-well-im-glowing-83549/" target="_blank" rel="noopener">Dr.G × Joe Jonas: Well I&#x27;m Glowing Challenge</a></h3>
+          <p class="desc">Stitch or green screen Joe Jonas&#x27;s Dr.G TikTok 3+ times (3 options with timestamps) using the Glass Skin Ritual Set or the NEW 3-step Reset Routine. Prizes: $10,000 highest GMV (min. $20,000), $5,000 most shoppable stitches, $3,000 second-highest GMV, $2,000 extra entry.</p>
+          <p class="prod"><b>Products</b> RED Cream, RED Foam Cleanser, Peeling Gel; 7-piece Glass Skin Ritual Set or 3-step Reset Routine</p>
+          <div class="meta"><span class="m-time">Dec 4 – 31; submit by Dec 31</span><span class="m-code">#83549</span></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com/drg-well-im-glowing-83549/" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com/drg-well-im-glowing-83549/">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com/drg-well-im-glowing-83549</div>
+        </article>
+        <article class="card" data-search="glass skin ritual set challenge dr. g contest creator challenge: post shoppable videos of the glass skin ritual set ($89.99, 60% off) to win from a $4,000 cash pool across two rounds, 13 winners. glass skin ritual set (7 products, $89.99) nov 16 – dec 31; winners paid dec 8 and jan 6 83518">
+          <div class="top"><span class="type">Contest</span></div>
+          <h3><a href="https://drg-glass-skin-contest-83518.overcastcreators.com" target="_blank" rel="noopener">Glass Skin Ritual Set Challenge</a></h3>
+          <p class="desc">Creator challenge: post shoppable videos of the Glass Skin Ritual Set ($89.99, 60% off) to win from a $4,000 cash pool across two rounds, 13 winners.</p>
+          <p class="prod"><b>Products</b> Glass Skin Ritual Set (7 products, $89.99)</p>
+          <div class="meta"><span class="m-time">Nov 16 – Dec 31; winners paid Dec 8 and Jan 6</span><span class="m-code">#83518</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-glass-skin-contest-83518.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-glass-skin-contest-83518.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-glass-skin-contest-83518.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="creator challenge dr. g contest two challenges: post 5 shoppable videos for a prada bag drawing, and $10k+ in cash for the top 25 by gmv. prada re-edition 2008 mini-bag ($1,150); $10k+ cash oct 20–31; winner announced nov 2 83512">
+          <div class="top"><span class="type">Contest</span></div>
+          <h3><a href="https://drg-contest-83512.overcastcreators.com" target="_blank" rel="noopener">Creator Challenge</a></h3>
+          <p class="desc">Two challenges: post 5 shoppable videos for a Prada bag drawing, and $10K+ in cash for the top 25 by GMV.</p>
+          <p class="prod"><b>Products</b> Prada Re-Edition 2008 mini-bag ($1,150); $10K+ cash</p>
+          <div class="meta"><span class="m-time">Oct 20–31; winner announced Nov 2</span><span class="m-code">#83512</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-contest-83512.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-contest-83512.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-contest-83512.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Product briefs <span>7</span></h3>
+        <div class="grid">
+        <article class="card" data-search="black snail collagen-to-mist serum dr. g product brief creator brief: spray serum with snail mucin and t3 collagen. 100 ml, $35.99 srp. black snail collagen-to-mist serum us tiktok shop launch, oct 1 ">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://drg-black-snail-collagen-mist-brief.overcastcreators.com" target="_blank" rel="noopener">Black Snail Collagen-to-Mist Serum</a></h3>
+          <p class="desc">Creator brief: spray serum with snail mucin and T3 collagen. 100 ml, $35.99 SRP.</p>
+          <p class="prod"><b>Products</b> Black Snail Collagen-to-Mist Serum</p>
+          <div class="meta"><span class="m-time">US TikTok Shop launch, Oct 1</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-black-snail-collagen-mist-brief.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-black-snail-collagen-mist-brief.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-black-snail-collagen-mist-brief.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="black snail cream dr. g product brief creator brief: korea&#x27;s #1 snail mucin cream. 50 ml, $35.99 srp. black snail cream us tiktok shop launch, oct 1 ">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://drg-black-snail-cream-brief.overcastcreators.com" target="_blank" rel="noopener">Black Snail Cream</a></h3>
+          <p class="desc">Creator brief: Korea&#x27;s #1 snail mucin cream. 50 ml, $35.99 SRP.</p>
+          <p class="prod"><b>Products</b> Black Snail Cream</p>
+          <div class="meta"><span class="m-time">US TikTok Shop launch, Oct 1</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-black-snail-cream-brief.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-black-snail-cream-brief.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-black-snail-cream-brief.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="black snail pdrn booster cream mask dr. g product brief creator brief: 3-in-1 cream mask with black pdrn. 50 ml, $41.99 srp. black snail pdrn booster cream mask us tiktok shop launch, oct 1 ">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://drg-black-snail-pdrn-brief.overcastcreators.com" target="_blank" rel="noopener">Black Snail PDRN Booster Cream Mask</a></h3>
+          <p class="desc">Creator brief: 3-in-1 cream mask with black PDRN. 50 ml, $41.99 SRP.</p>
+          <p class="prod"><b>Products</b> Black Snail PDRN Booster Cream Mask</p>
+          <div class="meta"><span class="m-time">US TikTok Shop launch, Oct 1</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-black-snail-pdrn-brief.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-black-snail-pdrn-brief.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-black-snail-pdrn-brief.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="black snail retinol ampoule dr. g product brief creator brief: retinol, peptide and collagen serum that targets 12 signs of aging. 50 ml, $41.99 srp. black snail retinol ampoule us tiktok shop launch, oct 1 ">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://drg-black-snail-retinol-brief.overcastcreators.com" target="_blank" rel="noopener">Black Snail Retinol Ampoule</a></h3>
+          <p class="desc">Creator brief: retinol, peptide and collagen serum that targets 12 signs of aging. 50 ml, $41.99 SRP.</p>
+          <p class="prod"><b>Products</b> Black Snail Retinol Ampoule</p>
+          <div class="meta"><span class="m-time">US TikTok Shop launch, Oct 1</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-black-snail-retinol-brief.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-black-snail-retinol-brief.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-black-snail-retinol-brief.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="brightening peeling gel dr. g product brief creator brief: korea&#x27;s no.1 peeling gel. 120 g, $25.99 srp. brightening peeling gel us tiktok shop launch, oct 1 ">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://drg-bright-peel-brief.overcastcreators.com" target="_blank" rel="noopener">Brightening Peeling Gel</a></h3>
+          <p class="desc">Creator brief: Korea&#x27;s No.1 peeling gel. 120 g, $25.99 SRP.</p>
+          <p class="prod"><b>Products</b> Brightening Peeling Gel</p>
+          <div class="meta"><span class="m-time">US TikTok Shop launch, Oct 1</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-bright-peel-brief.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-bright-peel-brief.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-bright-peel-brief.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="brightening vita peeling pads dr. g product brief creator brief: pha + vitamin c toner pads. 70 count, $30.99 srp. brightening vita peeling pads us tiktok shop launch, oct 1 ">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://drg-vita-pads-brief.overcastcreators.com" target="_blank" rel="noopener">Brightening Vita Peeling Pads</a></h3>
+          <p class="desc">Creator brief: PHA + vitamin C toner pads. 70 count, $30.99 SRP.</p>
+          <p class="prod"><b>Products</b> Brightening Vita Peeling Pads</p>
+          <div class="meta"><span class="m-time">US TikTok Shop launch, Oct 1</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-vita-pads-brief.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-vita-pads-brief.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-vita-pads-brief.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="r.e.d cream dr. g product brief creator brief: 100-hour cooling gel-cream with a 10-cica complex. 70 ml, $30.99 srp. r.e.d cream us tiktok shop launch, oct 1 ">
+          <div class="top"><span class="type">Product brief</span></div>
+          <h3><a href="https://drg-red-brief.overcastcreators.com" target="_blank" rel="noopener">R.E.D Cream</a></h3>
+          <p class="desc">Creator brief: 100-hour cooling gel-cream with a 10-CICA complex. 70 ml, $30.99 SRP.</p>
+          <p class="prod"><b>Products</b> R.E.D Cream</p>
+          <div class="meta"><span class="m-time">US TikTok Shop launch, Oct 1</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-red-brief.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-red-brief.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-red-brief.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Creator hubs <span>2</span></h3>
+        <div class="grid">
+        <article class="card" data-search="dr. g creator hub dr. g creator hub november creator brief and hub: founder story, samples, products, bundles, glass-skin content, hooks and videos. full dr. g range november ">
+          <div class="top"><span class="type">Creator hub</span></div>
+          <h3><a href="https://drg.overcastcreators.com" target="_blank" rel="noopener">Dr. G Creator Hub</a></h3>
+          <p class="desc">November creator brief and hub: founder story, samples, products, bundles, glass-skin content, hooks and videos.</p>
+          <p class="prod"><b>Products</b> Full Dr. G range</p>
+          <div class="meta"><span class="m-time">November</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="dr.g × creators corner dr. g creator hub creators corner-specific brief: priority pids, top 10, samples, bundles and hooks. full dr. g range oct 1 launch ">
+          <div class="top"><span class="type">Creator hub</span></div>
+          <h3><a href="https://drgxcc.overcastcreators.com" target="_blank" rel="noopener">Dr.G × Creators Corner</a></h3>
+          <p class="desc">Creators Corner-specific brief: priority PIDs, top 10, samples, bundles and hooks.</p>
+          <p class="prod"><b>Products</b> Full Dr. G range</p>
+          <div class="meta"><span class="m-time">Oct 1 launch</span></div>
+          <div class="actions">
+            <a class="open" href="https://drgxcc.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drgxcc.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drgxcc.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Launch offers <span>4</span></h3>
+        <div class="grid">
+        <article class="card" data-search="tier 2 launch offer dr. g launch offer tier 2 creator invite with retainer: $3,500 ($2k oct + $1.5k nov), plus commission. first 500 creators.  oct–nov 83504">
+          <div class="top"><span class="type">Launch offer</span></div>
+          <h3><a href="https://drg-launch-83504.overcastcreators.com" target="_blank" rel="noopener">Tier 2 launch offer</a></h3>
+          <p class="desc">Tier 2 creator invite with retainer: $3,500 ($2K Oct + $1.5K Nov), plus commission. First 500 creators.</p>
+          
+          <div class="meta"><span class="m-time">Oct–Nov</span><span class="m-code">#83504</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-launch-83504.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-launch-83504.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-launch-83504.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="tier 3 launch offer dr. g launch offer tier 3 creator invite with retainer: $2,500 ($1.5k oct + $1k nov), plus commission. first 500 creators.  oct–nov 83503">
+          <div class="top"><span class="type">Launch offer</span></div>
+          <h3><a href="https://drg-launch-83503.overcastcreators.com" target="_blank" rel="noopener">Tier 3 launch offer</a></h3>
+          <p class="desc">Tier 3 creator invite with retainer: $2,500 ($1.5K Oct + $1K Nov), plus commission. First 500 creators.</p>
+          
+          <div class="meta"><span class="m-time">Oct–Nov</span><span class="m-code">#83503</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-launch-83503.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-launch-83503.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-launch-83503.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="oc vip launch offer dr. g launch offer oc vip creator invite with retainer: $5,000 ($3k oct + $2k nov), plus commission. first 500 creators.  oct–nov 83502">
+          <div class="top"><span class="type">Launch offer</span></div>
+          <h3><a href="https://drg-launch-83502.overcastcreators.com" target="_blank" rel="noopener">OC VIP launch offer</a></h3>
+          <p class="desc">OC VIP creator invite with retainer: $5,000 ($3K Oct + $2K Nov), plus commission. First 500 creators.</p>
+          
+          <div class="meta"><span class="m-time">Oct–Nov</span><span class="m-code">#83502</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-launch-83502.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-launch-83502.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-launch-83502.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="tier 1 launch offer dr. g launch offer tier 1 creator invite with retainer: $5k for 8 videos in october plus $3k for 5 videos in november, plus commission.  oct–nov 83501">
+          <div class="top"><span class="type">Launch offer</span></div>
+          <h3><a href="https://drg-launch-83501.overcastcreators.com" target="_blank" rel="noopener">Tier 1 launch offer</a></h3>
+          <p class="desc">Tier 1 creator invite with retainer: $5K for 8 videos in October plus $3K for 5 videos in November, plus commission.</p>
+          
+          <div class="meta"><span class="m-time">Oct–Nov</span><span class="m-code">#83501</span></div>
+          <div class="actions">
+            <a class="open" href="https://drg-launch-83501.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-launch-83501.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-launch-83501.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Demos <span>1</span></h3>
+        <div class="grid">
+        <article class="card" data-search="dr. g demo store dr. g demo mock dtc storefront for dr. g. not a creator page. full dr. g range  ">
+          <div class="top"><span class="type">Demo</span></div>
+          <h3><a href="https://drg-demo-store.overcastcreators.com" target="_blank" rel="noopener">Dr. G demo store</a></h3>
+          <p class="desc">Mock DTC storefront for Dr. G. Not a creator page.</p>
+          <p class="prod"><b>Products</b> Full Dr. G range</p>
+          <div class="meta"></div>
+          <div class="actions">
+            <a class="open" href="https://drg-demo-store.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://drg-demo-store.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">drg-demo-store.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section class="panel" id="other" data-panel="other" aria-label="Demos &amp; more">
+      <div class="panel-head">
+        <h2>Demos &amp; more</h2>
+        <div class="subnav"><span class="subnav-item">Community <b>1</b></span><span class="subnav-item">Demo <b>2</b></span></div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Communitys <span>1</span></h3>
+        <div class="grid">
+        <article class="card" data-search="overcast creators homepage overcast community overcast creators homepage: &quot;the #1 tiktok shop beauty creator community in america&quot;, with apply-to-join.   ">
+          <div class="top"><span class="type">Community</span><span class="m-brand">Overcast</span></div>
+          <h3><a href="https://overcastcreators.com" target="_blank" rel="noopener">Overcast Creators homepage</a></h3>
+          <p class="desc">Overcast Creators homepage: &quot;the #1 TikTok Shop beauty creator community in America&quot;, with apply-to-join.</p>
+          
+          <div class="meta"></div>
+          <div class="actions">
+            <a class="open" href="https://overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+      <div class="typegroup">
+        <h3 class="typehead">Demos <span>2</span></h3>
+        <div class="grid">
+        <article class="card" data-search="creator hub app demo l&#x27;oréal groupe demo demo creator dashboard app: commission, payouts and featured campaigns (volume liberté, cerave and others).   ">
+          <div class="top"><span class="type">Demo</span><span class="m-brand">L&#x27;Oréal Groupe</span></div>
+          <h3><a href="https://log-creator-hub-demo.overcastcreators.com" target="_blank" rel="noopener">Creator Hub app demo</a></h3>
+          <p class="desc">Demo creator dashboard app: commission, payouts and featured campaigns (Volume Liberté, CeraVe and others).</p>
+          
+          <div class="meta"></div>
+          <div class="actions">
+            <a class="open" href="https://log-creator-hub-demo.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="https://log-creator-hub-demo.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">log-creator-hub-demo.overcastcreators.com</div>
+        </article>
+        <article class="card" data-search="lightning optimize lightning demo demo of the lightning cms workspace for m·a·c: hero skus, creator videos, generated landing pages and ad performance. not a creator page.   ">
+          <div class="top"><span class="type">Demo</span><span class="m-brand">Lightning</span></div>
+          <h3><a href="http://lightning-optimize.overcastcreators.com" target="_blank" rel="noopener">Lightning Optimize</a></h3>
+          <p class="desc">Demo of the Lightning CMS workspace for M·A·C: hero SKUs, creator videos, generated landing pages and ad performance. Not a creator page.</p>
+          
+          <div class="meta"></div>
+          <div class="actions">
+            <a class="open" href="http://lightning-optimize.overcastcreators.com" target="_blank" rel="noopener">Open page ↗</a>
+            <button type="button" class="copy" data-url="http://lightning-optimize.overcastcreators.com">Copy link</button>
+          </div>
+          <div class="host">lightning-optimize.overcastcreators.com</div>
+        </article>
+        </div>
+      </div>
+    </section>
+  <p class="empty" id="empty">No pages match that search.</p>
+</main>
+
+<footer>
+  <div class="wrap">Overcast Creators · Creator pages directory · Updated Dec 8, 2026</div>
+</footer>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var tabs = [].slice.call(document.querySelectorAll('.tab'));
+  var panels = [].slice.call(document.querySelectorAll('.panel'));
+  var q = document.getElementById('q');
+  var current = 'all';
+  function apply() {
+    var term = q.value.trim().toLowerCase();
+    var shown = 0;
+    panels.forEach(function (p) {
+      var inTab = current === 'all' || p.dataset.panel === current;
+      var any = false;
+      p.querySelectorAll('.typegroup').forEach(function (g) {
+        var gAny = false;
+        g.querySelectorAll('.card').forEach(function (c) {
+          var ok = !term || c.dataset.search.indexOf(term) !== -1;
+          c.hidden = !ok; if (ok) gAny = true;
+        });
+        g.hidden = !gAny; if (gAny) any = true;
+      });
+      p.hidden = !(inTab && any);
+      if (!p.hidden) shown += p.querySelectorAll('.card:not([hidden])').length;
+    });
+    document.getElementById('empty').style.display = shown ? 'none' : 'block';
+  }
+  function select(slug, push) {
+    if (!tabs.some(function (t) { return t.dataset.tab === slug; })) slug = 'all';
+    current = slug;
+    tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.tab === slug ? 'true' : 'false'); });
+    apply();
+    if (push) history.replaceState(null, '', slug === 'all' ? location.pathname : '#' + slug);
+  }
+  tabs.forEach(function (t) { t.addEventListener('click', function () { select(t.dataset.tab, true); window.scrollTo({ top: 0 }); }); });
+  q.addEventListener('input', apply);
+  window.addEventListener('hashchange', function () { select(location.hash.slice(1) || 'all', false); });
+  select(location.hash.slice(1) || 'all', false);
+  if (location.hash) window.scrollTo({ top: 0 });
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var done = function () { b.textContent = 'Copied!'; setTimeout(function () { b.textContent = 'Copy link'; }, 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.url).then(done, done); else done();
+    });
+  });
+})();
+</script>
+</body>
+</html>
