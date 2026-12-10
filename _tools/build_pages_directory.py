@@ -18,6 +18,7 @@ BRANDS = [
     ('loreal-paris', "L'Oréal Paris", ["L'Oréal Paris"]),
     ('nyx', 'NYX', ['NYX Professional Makeup']),
     ('dr-g', 'Dr.G', ['Dr. G']),
+    ('too-faced', 'Too Faced', ['Too Faced']),
     ('other', 'Other', None),
 ]
 TYPE_ORDER = ['Contest', 'Product brief', 'Bundle brief', 'Creator hub', 'Launch offer', 'Community', 'Demo']
