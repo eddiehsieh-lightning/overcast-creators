@@ -19,6 +19,7 @@ BRANDS = [
     ('nyx', 'NYX', ['NYX Professional Makeup']),
     ('dr-g', 'Dr.G', ['Dr. G']),
     ('too-faced', 'Too Faced', ['Too Faced']),
+    ('mimitime', 'Mimitime', ['Mimitime']),
     ('other', 'Other', None),
 ]
 TYPE_ORDER = ['Contest', 'Product brief', 'Bundle brief', 'Creator hub', 'Launch offer', 'Community', 'Demo']
