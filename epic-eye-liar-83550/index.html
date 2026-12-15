@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Epic Eye Liar · Creator brief · Overcast Creators</title>
-<meta name="description" content="NYX Professional Makeup Epic Eye Liar creator brief: the dual-sided liquid + gel pencil liner, 3 ways to eye lie, 12 shade duos, hooks and the NYX Creator Community.">
+<meta name="description" content="NYX Professional Makeup Epic Eye Liar creator brief: the dual-sided liquid + gel pencil liner, 3 ways to eye lie, 12 shade duos, hooks, posting rules and the NYX Creator Community.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
@@ -148,6 +148,29 @@
   .visual .pics figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
   .visual figure { margin: 0; }
 
+
+  /* Posting rules */
+  .rules-sec { background: linear-gradient(180deg, var(--night), #1a0f3d); }
+  .confid { margin-top: 22px; display: flex; gap: 14px; align-items: flex-start; border: 1px solid rgba(255,79,163,.55); background: rgba(255,79,163,.1); border-radius: 14px; padding: 14px 18px; font-size: 14px; color: var(--muted); }
+  .confid b { color: var(--pink); font-family: var(--cond); font-weight: 400; letter-spacing: .1em; text-transform: uppercase; font-size: 15px; white-space: nowrap; }
+  .rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 26px; }
+  .rule { background: rgba(255,255,255,.05); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 2.4vw, 28px); display: flex; flex-direction: column; }
+  .rule .label { font-family: var(--cond); font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--cyan); }
+  .rule h3 { font-family: var(--cond); font-weight: 400; font-size: clamp(28px, 2.8vw, 36px); text-transform: uppercase; line-height: .95; margin: 6px 0 14px; }
+  .rule ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .rule li { position: relative; padding-left: 30px; color: var(--muted); }
+  .rule li::before { content: ""; position: absolute; left: 0; top: .2em; width: 20px; height: 20px; border-radius: 50%; background: var(--cyan) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 7' fill='none' stroke='%23120A2A' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat; }
+  .rule.disc { border-color: var(--pink); background: rgba(255,79,163,.08); }
+  .rule.disc .label { color: var(--pink); }
+  .rule.disc li::before { background-color: var(--pink); }
+  .rule li b { color: #fff; }
+  .tags { display: grid; gap: 8px; margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--line); }
+  .tagrow { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: rgba(255,255,255,.07); border-radius: 12px; padding: 8px 8px 8px 14px; }
+  .tagrow span { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); display: block; }
+  .tagrow code { font: 700 15px Poppins, sans-serif; color: #fff; overflow-wrap: anywhere; }
+  .tagrow button { flex: none; font: 700 11px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--night); background: var(--cyan); border: 0; border-radius: 999px; padding: 8px 12px; cursor: pointer; min-height: 32px; }
+  .tagrow button:hover { background: #fff; }
+
   /* Community */
   .community-sec { background: linear-gradient(180deg, var(--night), var(--deep)); }
   .community { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; background: #fff; color: var(--night); border-radius: var(--radius); padding: clamp(24px, 3.4vw, 40px); }
@@ -174,7 +197,7 @@
     section { scroll-margin-top: 90px; }
     .hero-grid { grid-template-columns: 1fr; }
     .claims { grid-template-columns: 1fr 1fr; }
-    .look-grid, .hooks { grid-template-columns: 1fr; }
+    .look-grid, .hooks, .rules { grid-template-columns: 1fr; }
   }
   @media (max-width: 720px) {
     .ends, .visual, .community { grid-template-columns: 1fr; }
@@ -208,6 +231,7 @@
       <a href="#looks">3 looks</a>
       <a href="#shades">Shades</a>
       <a href="#brief">Hooks</a>
+      <a href="#rules">Rules</a>
       <a href="#community">Community</a>
     </nav>
   </div>
@@ -405,6 +429,51 @@
           <figure><img src="hook-example-1.webp" alt="Visual hook example: one eye lined, the other covered" width="1100" height="693" loading="lazy"><figcaption>Visual hook example</figcaption></figure>
           <figure><img src="hook-example-2.webp" alt="Visual hook example: the finished liner look" width="1100" height="613" loading="lazy"><figcaption>The reveal</figcaption></figure>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rules-sec" id="rules">
+    <div class="wrap">
+      <span class="kicker">TikTok Shop guidelines</span>
+      <h2 class="title">Before you <em>post</em></h2>
+      <div class="confid" role="note"><b>Confidential</b><p>These TikTok Shop guidelines are strictly confidential and for internal use only. They shouldn't be shared, distributed or disclosed to external parties.</p></div>
+      <div class="rules">
+        <article class="rule">
+          <span class="label">In every video</span>
+          <h3>Content musts</h3>
+          <ul>
+            <li>Say or caption the full product name and shade.</li>
+            <li>Show the product naturally within the first 3–5 seconds.</li>
+            <li>Talk about your favorite product benefits in your own words.</li>
+            <li>Zoom in on your face for a close-up of the application.</li>
+          </ul>
+        </article>
+        <article class="rule disc">
+          <span class="label">Required for Spark Ads</span>
+          <h3>Mandatory disclosures</h3>
+          <ul>
+            <li>Use the correct text overlay and caption so the video can be used for paid media (Spark Ads).</li>
+            <li>Keep a <b>"NYX Cosmetics Partner"</b> text overlay on screen for the whole video.</li>
+            <li>Include <b>#NYXCosmeticsPartner</b> and <b>@nyxcosmetics</b> in the caption.</li>
+            <li>Always call the brand <b>"NYX Professional Makeup,"</b> never just "NYX."</li>
+          </ul>
+        </article>
+        <article class="rule">
+          <span class="label">Copy and paste</span>
+          <h3>Tag and connect</h3>
+          <ul>
+            <li>Add a "NYX Cosmetics Partner" text overlay in the video.</li>
+            <li>Disclose that NYX Cosmetics gifted the item.</li>
+            <li>Put #NYXCosmeticsPartner in the caption.</li>
+          </ul>
+          <div class="tags">
+            <div class="tagrow"><div><span>Text overlay</span><code id="t-overlay">NYX Cosmetics Partner</code></div><button type="button" data-copy="t-overlay">Copy</button></div>
+            <div class="tagrow"><div><span>Account tag</span><code id="t-acct">@nyxcosmetics</code></div><button type="button" data-copy="t-acct">Copy</button></div>
+            <div class="tagrow"><div><span>Hashtag</span><code id="t-hash">#NYXCosmeticsPartner</code></div><button type="button" data-copy="t-hash">Copy</button></div>
+            <div class="tagrow"><div><span>Brand name</span><code id="t-brand">NYX</code></div><button type="button" data-copy="t-brand">Copy</button></div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
