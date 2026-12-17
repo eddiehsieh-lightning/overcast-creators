@@ -19,6 +19,7 @@ BRANDS = [
     ('nyx', 'NYX', ['NYX Professional Makeup']),
     ('dr-g', 'Dr.G', ['Dr. G']),
     ('too-faced', 'Too Faced', ['Too Faced']),
+    ('maybelline', 'Maybelline', ['Maybelline']),
     ('mimitime', 'Mimitime', ['Mimitime']),
     ('other', 'Other', None),
 ]
