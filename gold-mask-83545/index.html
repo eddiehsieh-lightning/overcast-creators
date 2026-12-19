@@ -154,7 +154,10 @@
     .thumb { width: 120px; }
     .scope { grid-template-columns: 1fr; }
   }
-  .hero figure img.pack { object-fit: contain; background: #fff; }
+  .hero figure .panel { position: relative; aspect-ratio: 5 / 4; overflow: hidden; border-bottom: 3px solid var(--acc);
+    background: radial-gradient(70% 60% at 50% 42%, #fffaf0 0%, var(--tint) 38%, var(--light) 100%); }
+  .hero figure .panel::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 6%; height: 7%; border-radius: 50%; background: rgba(94,70,18,.22); filter: blur(14px); }
+  .hero figure img.pack { position: absolute; z-index: 1; top: 8%; left: 50%; width: auto; height: 82%; max-width: 80%; aspect-ratio: auto; object-fit: contain; border: 0; transform: translateX(-50%) rotate(-3deg); filter: drop-shadow(0 18px 22px rgba(94,70,18,.25)); }
 </style>
 </head>
 <body>
@@ -178,7 +181,7 @@
         <p class="lede">We&#x27;re so excited to partner with you on the launch of our first-ever gold hydrogel mask: the L&#x27;Oréal Paris Collagen Rich Skin Gold Mask. It loads skin with collagen to level up glow and firmness, turning gold in just 90 minutes.</p><p class="lede">Your audience loves a self-care moment and the latest K-beauty skin hacks, so let&#x27;s show them the new gold standard of face masks. Invest in gold, wear rich skin.</p>
       </div>
       <figure>
-        <img class="pack" src="box.webp" alt="L&#x27;Oréal Paris Collagen Extraordinary Glow Gold Hydrogel Mask box, 4 facial hydrogel masks" width="517" height="588" fetchpriority="high">
+        <div class="panel"><img class="pack" src="box-cut.webp" alt="L&#x27;Oréal Paris Collagen Extraordinary Glow Gold Hydrogel Mask box, 4 facial hydrogel masks" width="501" height="570" fetchpriority="high"></div>
         <figcaption>*TikTok Shop exclusive · Korean beauty technology</figcaption>
       </figure>
     </div>
