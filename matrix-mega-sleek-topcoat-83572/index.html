@@ -142,6 +142,13 @@ h1{font-size:clamp(42px,6.4vw,84px);font-weight:900;line-height:.96;letter-spaci
 .dd img{margin:0 auto;border-radius:12px}
 
 /* earn */
+.join{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;background:#fff;color:var(--ink);border-radius:30px;padding:clamp(22px,3.4vw,38px);box-shadow:0 18px 44px rgba(0,0,0,.16);margin-bottom:clamp(44px,6vw,72px)}
+.join img{width:230px;border-radius:14px;border:1px solid #eee}
+.join .kicker{color:var(--acc);opacity:1;margin-bottom:8px}
+.join h2{font-size:clamp(26px,3vw,38px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin-bottom:12px}
+.join p{font-size:17px}
+.join .scan{font-weight:700;margin-top:12px}
+.join .btn{background:var(--acc);color:#fff;margin-top:16px}
 .earn{padding:clamp(56px,7vw,90px) 0;color:#fff;background:radial-gradient(80% 120% at 50% 0%,var(--mid),var(--deep))}
 .earn .kicker{text-align:center}
 .egrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.4vw,24px);margin-top:clamp(28px,4vw,40px)}
@@ -170,7 +177,8 @@ footer{background:#0b0b0b;color:#fff}
   .card-grid,.card-grid.two,.opt{grid-template-columns:1fr}
   .phones{justify-content:flex-start}
   .card-grid .phones,.opt .phones{order:2}
-  .rgrid,.egrid{grid-template-columns:1fr}
+  .rgrid,.egrid,.join{grid-template-columns:1fr}
+  .join{text-align:center}.join img{margin:0 auto;width:200px}
   .bar nav{display:none}
 }
 @media (max-width:560px){
@@ -243,6 +251,12 @@ footer{background:#0b0b0b;color:#fff}
 
 <section class="earn" id="earn">
   <div class="wrap">
+    <div class="join reveal">
+      <img src="lark-qr.webp" alt="QR code to join the Matrix Creator Community group on Lark" width="230" height="230">
+      <div><p class="kicker">Join the Matrix Party!</p><h2>Matrix Creator Community on Lark</h2>
+      <p>Join our Lark group to get daily trend updates, fun challenges to earn extra cash, and all the Matrix magic!</p>
+      <p class="scan">Scan the group QR code to join now.</p><a class="btn" href="https://applink.larksuite.com/client/chat/chatter/add_by_link?link_token=17fh671a-7834-4bc4-909b-0b9fe4pf4eub&amp;qr_code=true" target="_blank" rel="noopener">On your phone? Tap to join on Lark <span aria-hidden="true">↗</span></a></div>
+    </div>
     <p class="kicker light">Let’s win together</p>
     <h2 class="sec">How you earn with Matrix</h2>
     <div class="egrid">
