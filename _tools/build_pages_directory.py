@@ -22,6 +22,7 @@ BRANDS = [
     ('maybelline', 'Maybelline', ['Maybelline']),
     ('mimitime', 'Mimitime', ['Mimitime']),
     ('cocokind', 'cocokind', ['cocokind']),
+    ('matrix', 'Matrix', ['Matrix']),
     ('other', 'Other', None),
 ]
 TYPE_ORDER = ['Contest', 'Product brief', 'Bundle brief', 'Creator hub', 'Launch offer', 'Community', 'Demo']
